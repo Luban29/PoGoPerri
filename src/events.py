@@ -1,6 +1,6 @@
 # Události pro záložku "Události" -> docs/data/events.json
 # Časy jsou místní (jak je udává hra), u GO Battle League a Global Challenge přepočtené z PT/PST na SEČ.
-# Zdroje: Leek Duck, pokemongo.com, Pokémon GO Hub, Dittobase (stav k 27. 11. 2026).
+# Zdroje: Leek Duck, pokemongo.com, Pokémon GO Hub, Dittobase (stav k 29. 11. 2026).
 # Eventy od 15. 12. dál podle ScrapedDuck (data z Leek Duck): názvy, časy, bossové a bonusy Spotlight Hours; ostatní detaily zatím neoznámeny.
 import json
 
@@ -188,6 +188,13 @@ ev(id="tropical-paradise", cat="event", title="Tropical Paradise", start="2026-1
        "Deluxe 4,99 USD (s +6 ranky 6,99 USD). Odměny vyzvedni do st 9. 12. 20:00."]),
    ], src="https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/")
 
+ev(id="go-pass-dec", cat="event", title="GO Pass: December", start="2026-12-01T10:00", end="2027-01-05T10:00",
+   summary="Měsíční GO Pass na prosinec s encounterem Kyurema.",
+   sections=[dict(h="Co víme", list=["Dostaneš ho automaticky v út 1. 12. 10:00, body sbírej do út 5. 1. 2027 10:00.",
+       "Odměny: encounter s Kyuremem, s Deluxe navíc Timed Incubator. Cena Deluxe zatím neoznámena.",
+       "Listopadový GO Pass (Groudon) končí 1. 12. 10:00, odměny z něj vyzvedni do čt 3. 12. 10:00."])],
+   src="https://pokemongohub.net/post/event/pokemon-go-december-2026-events/")
+
 ev(id="regidrago-dec", bosses=[["raid","5","regidrago"]], cat="raid", title="5★ raidy: Regidrago", start="2026-12-02T06:00", end="2026-12-08T22:00",
    summary="Regidrago v 5★ raidech, Raid Hour st 2. 12. 18–19.",
    sections=[dict(h="Boss", mons=[["Regidrago", 0]]), dict(h="Raid Hour", list=["Středa 2. 12. 18:00–19:00"])],
@@ -233,15 +240,18 @@ ev(id="champions-celebration", bosses=[["raid","5","latias"],["raid","5","latios
    sections=[
      dict(h="Bonusy", list=["Vyšší šance na Kecleona u PokéStopů.", "GO Pass Rank 1: 7× GO Transporter Energy za hodinu (přesun do Pokémon HOME).",
        "Rank 10: 2× Catch Candy (nesčítá se s Community Day).", "Rank 20: +3 000 XP za raid, s Deluxe až 2 raid passy denně z Gymů.",
-       "Pošli Pokémona přes HOME do Pokémon Champions a dostaneš dárek do Champions mailboxu."]),
-     dict(h="Ve volné přírodě", mons=[["Charmander", 0], ["Starly", 0], ["Grookey", 0], ["Absol", 0], ["Gible", 0]], note="Seznam není úplný, další Pokémoni zatím neoznámeni."),
+       "Pošli Pokémona chyceného v GO přes HOME do Pokémon Champions (8. 12. 2:00 – 18. 12. 15:59 SEČ): v Champions mailboxu dostaneš outfit profesorky Willow a za Pokémony z 10 regionů až 10 Training Tickets."]),
+     dict(h="Ve volné přírodě", mons=[["Charmander", 0], ["Starly", 0], ["Grookey", 0], ["Absol", 0], ["Gible", 0]], note="Absol a Gible jsou vzácnější."),
      dict(h="Raidy", groups=[["1★", [["Bagon", 0], ["Litten", 0], ["Frigibax", 0]]], ["3★", [["Raichu", 0], ["Garchomp", 0], ["Rillaboom", 0]]],
        ["5★ (9.–15. 12.)", [["Latias", 0], ["Latios", 0], ["Heatran", 0], ["Cobalion", 0], ["Terrakion", 0], ["Virizion", 0], ["Regieleki", 0], ["Regidrago", 0]]]]),
      dict(h="5★ raidy", list=["Legendy se střídají podle rozpisu, který zatím není oznámený. Speciální pozadí jen během eventu.",
-       "Raid Hour st 9. 12. 18:00–19:00, boss zatím neoznámen."]),
+       "Raid Hour st 9. 12. 18:00–19:00, boss zatím neoznámen.", "Event raidy mají Special Background jen do po 14. 12. 20:00."]),
      dict(h="Field Research", list=["Eventové úkoly s Rare Candy jako odměnou."]),
-     dict(h="GO Pass", list=["Deluxe 4,99 USD (s +6 ranky 6,99 USD): Elite Charged TM, Rare Candy XL a další. Odměny vyzvedni do st 16. 12. 20:00."]),
-   ], src="https://www.dittobase.com/pokemon-go/events/pokemon-champions-celebration-event-2026")
+     dict(h="GO Pass", list=["Zdarma automaticky 8. 12. 10:00: eventové encountery, Golden Razz, Silver Pinap, Premium Battle Pass.",
+       "Deluxe 4,99 USD (s +6 ranky 6,99 USD): víc encounterů, Premium Battle Passy, Elite Charged TM a Rare Candy XL.",
+       "Body sbírej do po 14. 12. 20:00, odměny vyzvedni do st 16. 12. 20:00."]),
+     dict(h="Stickery", list=["Z PokéStopů a dárků."]),
+   ], src="https://pokemongohub.net/post/event/pokemon-champions-celebration-2026/")
 
 ev(id="mega-gengar", bosses=[["raid","mega","gengar_mega"]], cat="raid", title="Mega Gengar v Mega raidech", start="2026-12-09T06:00", end="2026-12-15T22:00",
    summary="Mega Gengar v Mega raidech.", sections=[dict(h="Boss", mons=[["Mega Gengar", 0]])],
@@ -252,21 +262,35 @@ ev(id="spotlight-starly", cat="spotlight", title="Spotlight Hour: Starly", start
    src="https://leekduck.com/events/pokemonspotlighthour2026-12-10/")
 
 ev(id="minior-geminids", cat="event", title="Minior Showers: Geminids", start="2026-12-11T17:00", end="2026-12-16T23:59",
-   summary="Meteorický roj s Miniorem, debutují dvě nové formy Minior.",
-   sections=[dict(h="Co víme", list=["Dvě nové formy Minior. Další bonusy zatím nemáme ověřené."])],
-   src="https://leekduck.com/events/minior-showers-geminids-2026/")
+   summary="Meteorický roj s Miniorem, na severní polokouli debutuje další barva jádra.",
+   sections=[dict(h="Bonusy", list=["Každý den 17:00–21:00 padají na obloze hvězdy a Minior se objevuje častěji.",
+       "Víc Stardust za chycení Miniora (přesné číslo zatím neoznámeno).",
+       "Na severní a jižní polokouli debutuje každá jiná barva jádra Miniora. Které to budou, zatím neoznámeno."]),
+     dict(h="Pokémon", mons=[["Minior", 0]], note="Rock/Flying. Meteor Form má vyšší obranu, pod 50 % HP se v GBL, proti Team GO Rocket a leaderům změní na Core Form s vyšším útokem."),
+     dict(h="Research", list=["Timed nebo Field Research zatím neoznámeno."])],
+   src="https://pokemongo.com/en/news/minior-meteor-showers-2026")
 
 ev(id="december-cd", cat="cd", title="Prosincový Community Day", start="2026-12-12T14:00", end="2026-12-13T17:00", featured=1,
-   summary="Dva dny s Pokémony ze všech letošních Community Days, 14–17 v sobotu i v neděli.",
+   summary="Dva dny s Pokémony ze všech letošních Community Days, 14–17 v sobotu i v neděli, a všechny jejich exkluzivní útoky.",
    sections=[
-     dict(h="Featured Pokémoni", mons=[["Vulpix", 0], ["Vulpix (Alolan)", 0], ["Grookey", 0], ["Scorbunny", 0], ["Lechonk", 0], ["Tinkatink", 0], ["Piplup", 0],
-       ["Zorua", 0], ["Pawniard", 0], ["Sobble", 0], ["Nickit", 0], ["Frigibax", 0], ["Gible", 0], ["Deino", 0]],
-       note="Rozdělení po dnech a exkluzivní útoky zatím nemáme ověřené."),
-     dict(h="Bonusy 14–17", list=["Víc featured Pokémonů ve volné přírodě", "2× XP a 2× Stardust za chycení", "2× Catch Candy",
+     dict(h="Sobota 12. 12. · 14–17", mons=[["Vulpix", 0], ["Vulpix (Alolan)", 0], ["Grookey", 0], ["Scorbunny", 0], ["Lechonk", 0], ["Tinkatink", 0], ["Piplup", 0]],
+          note="Piplup se může objevit taky. Featured Pokémoni se ukazují už od 9 do 21."),
+     dict(h="Neděle 13. 12. · 14–17", mons=[["Zorua", 0], ["Pawniard", 0], ["Sobble", 0], ["Nickit", 0], ["Frigibax", 0], ["Gible", 0], ["Deino", 0]],
+          note="Gible a Deino se můžou objevit taky. Featured Pokémoni se ukazují už od 9 do 21."),
+     dict(h="Exkluzivní útoky (evoluce so 9:00 – ne 21:00)", list=["Ninetales: Energy Ball · Alolan Ninetales: Chilling Water",
+       "Rillaboom: Frenzy Plant · Cinderace: Blast Burn · Inteleon: Hydro Cannon · Empoleon: Hydro Cannon",
+       "Oinkologne: Mud Slap (rychlý) · Tinkaton: Gigaton Hammer · Zoroark: Sucker Punch (rychlý)",
+       "Kingambit: Kowtow Cleave · Thievul: Icy Wind · Baxcalibur: Glaive Rush · Garchomp: Earth Power · Hydreigon: Brutal Swing",
+       "Bisharp se do ne 21:00 vyvine v Kingambita po poražení jednoho Dark nebo Steel raid bosse s Bisharpem jako buddy."]),
+     dict(h="Bonusy 14–17", list=["2× XP a 2× Stardust za chycení", "2× Catch Candy",
        "2× šance na Candy XL za chycení (od levelu 31)", "1/2 vzdálenost u vajíček vložených během eventu"]),
      dict(h="Bonusy so 9:00 – ne 21:00", list=["Incense na 3 hodiny (kromě Daily Adventure)", "Lure Module na 1 hodinu", "Až 2 Special Trades za den",
        "Trade o 50 % levněji"]),
-   ], src="https://leekduck.com/events/december-communityday2026/")
+     dict(h="Research", list=["Field Research: encountery s Pokémony z minulých Community Days, šance na Special Background. Úkoly zatím neoznámeny.",
+       "Special Research (4,99 USD): encountery s Pokémony z Community Days a Community Day Classic se Special Background, Elite Charged TM, Elite Fast TM, Rocket Radar. Jde darovat kamarádům od Great Friends.",
+       "Ve Web Storu Ultra Community Day Box (4,99 USD) se Special Research a Premium Battle Passem.",
+       "Check-in u Community Ambassadora: Timed Research s encountery Pokémonů z letošních Community Days."]),
+   ], src="https://pokemongo.com/news/community-day-december-2026")
 
 ev(id="ho-oh-dec", bosses=[["raid","5","ho_oh"]], cat="raid", title="5★ raidy: Ho-Oh", start="2026-12-16T06:00", end="2026-12-22T22:00",
    summary="Ho-Oh v 5★ raidech, Raid Hour st 16. 12. 18–19.",
@@ -381,7 +405,7 @@ WEEKLY = [["Úterý", "Showcase Tuesday", "Až 20 kategorií PokéStop Showcase,
           ["Pátek", "Friendship Friday", "2 Special Trades, vyšší šance na Lucky Trade, trade až o 10 % levněji, 2 Candy XL (lvl 31+). Jen osobní trade."],
           ["Neděle", "Scenic Sunday", "Víc Pokémonů i na Routes, kratší vzdálenost na Buddy Candy, Mateo až 3× denně."]]
 
-json.dump({"updated": "2026-11-27", "events": E, "codes": CODES, "weekly": WEEKLY,
+json.dump({"updated": "2026-11-29", "events": E, "codes": CODES, "weekly": WEEKLY,
            "redeem": "https://store.pokemongo.com/offer-redemption"},
           open("../docs/data/events.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(E), "events")
