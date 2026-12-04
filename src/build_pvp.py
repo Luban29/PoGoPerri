@@ -76,14 +76,15 @@ for key, cap, path in LEAGUES:
         charged = [m for m in p['chargedMoves'] if m in MOVES]
         for m in [r['moveset'][0]] + list(use_f):
             if m in MOVES and m not in fast: fast.append(m)
-        for m in r['moveset'][1:] + list(use_c):
+        for m in r['moveset'][1:] + list(use_c):  # 'none' odfiltruje podmínka níž
             if m in MOVES and m not in charged: charged.append(m)
-        for m in fast + charged + r['moveset']: used_moves.add(m)
+        ms = [m for m in r['moveset'] if m in MOVES]  # PvPoke dává 'none', když Pokémon nemá nabitý útok
+        for m in fast + charged + ms: used_moves.add(m)
         for o in r.get('matchups', []) + r.get('counters', []):
             out['names'][o['opponent']] = POKE.get(o['opponent'], {}).get('speciesName', o['opponent'])
         rows.append({
             'id': sid, 'n': p['speciesName'], 'dex': p['dex'], 'ty': types, 'k': kind,
-            's': r['score'], 'sc': r['scores'], 'ms': r['moveset'],
+            's': r['score'], 'sc': r['scores'], 'ms': ms,
             'lv': lvl, 'iv': iv, 'cp': cp(p['baseStats'], iv, lvl), 'bs': p['baseStats'],
             'st': r.get('stats', {}),
             'f': [[m, use_f.get(m, 0), 1 if m in elite else 0] for m in fast],

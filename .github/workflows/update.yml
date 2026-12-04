@@ -19,11 +19,12 @@ jobs:
       - name: Přepočítat
         working-directory: src
         run: |
-          python3 build_data.py
-          python3 build_pvp.py
-          python3 bosses.py
-          python3 events.py
-          python3 auto.py | tee ../auto.log
+          # Každý skript běží zvlášť: když jeden spadne (třeba kvůli novince v datech), ostatní data se i tak obnoví
+          # a chyba se ukáže až na konci běhu.
+          fail=0
+          for f in build_data.py build_pvp.py bosses.py events.py; do python3 $f || { echo "::error::$f selhal"; fail=1; }; done
+          python3 auto.py | tee ../auto.log || fail=1
+          echo $fail > ../fail.txt
       - name: Nahrát změny
         run: |
           git config user.name "github-actions[bot]"
@@ -32,3 +33,6 @@ jobs:
           if git diff --cached --quiet; then echo "beze změn"; exit 0; fi
           git commit -m "Automatická aktualizace dat $(date +%Y-%m-%d)" -m "$(cat auto.log)"
           git push
+      - name: Ohlásit chybu
+        if: always()
+        run: test "$(cat fail.txt 2>/dev/null || echo 0)" = "0"
