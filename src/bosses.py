@@ -1,29 +1,19 @@
 # Aktuální raid bossové, Max Battle bossové a seznam Dynamax/Gigantamax Pokémonů -> docs/data/bosses.json
 # Zdroje: Pokémon GO Hub (Current Raid Bosses, 15. 11. 2026), Leek Duck (Twilight Wishes, Deoxys, Mega Metagross,
 # Dynamax Trails), GO Hub DB a godex.site/maxdex (seznam Dynamax a Gigantamax Pokémonů).
+# 6. 12. 2026: Shadow 1★/3★ podle ScrapedDuck, Clone Special Raid Day a Winter Holiday podle pokemongo.com.
 # 27. 11. 2026: prosincové raidy a Max Mondays podle ScrapedDuck (Leek Duck), stránky Leek Duck nebyly dostupné.
 # Zacian (Crowned Sword), Zamazenta (Crowned Shield) a Eternatus mají v Max Battles pevný Max útok (viz FIXED v index.html).
 import json, re
 pve = json.load(open('../docs/data/pve.json')); IDS = {m[0]: m for m in pve['mons']}
 
-NOW = ('2026-11-16T06:00', '2026-12-01T22:00')  # sezónní rotace do konce Twilight Trails
-NEXT = ('2026-11-24T10:00', '2026-12-01T22:00')
-OLD = ('2026-11-16T06:00', '2026-11-24T10:00')  # běžní 1★/3★ bossové, od Twilight Wishes je Leek Duck už neuvádí
+SEASON = ('2026-12-02T06:00', '2027-03-01T10:00')  # Shadow 1★/3★ rotace Daydream Destinations, auto.py je ukončí, až z raidů zmizí
 RAIDS = [
   # tier, id, from, to, label (optional)
-  ('5', 'deoxys', '2026-11-25T06:00', '2026-12-01T22:00'), ('5', 'deoxys_attack', '2026-11-25T06:00', '2026-12-01T22:00'),
-  ('5', 'deoxys_defense', '2026-11-25T06:00', '2026-12-01T22:00'), ('5', 'deoxys_speed', '2026-11-25T06:00', '2026-12-01T22:00'),
-  ('mega', 'beedrill_mega', '2026-11-24T10:00', '2026-11-30T20:00'), ('mega', 'houndoom_mega', '2026-11-24T10:00', '2026-11-30T20:00'),
-  ('mega', 'sableye_mega', '2026-11-24T10:00', '2026-11-30T20:00'), ('mega', 'manectric_mega', '2026-11-24T10:00', '2026-11-30T20:00'),
-  ('mega', 'metagross_mega', '2026-11-25T06:00', '2026-12-01T22:00'),
-  ('s5', 'tornadus_incarnate', '2026-11-16T06:00', '2026-12-01T22:00', 'Shadow Tornadus (Incarnate)'),
-  ('3', 'marowak_alolan', *OLD), ('3', 'liepard', *OLD), ('3', 'golurk', *OLD),
-  ('3', 'espeon', '2026-11-24T10:00', '2026-11-30T20:00', 'Espeon (sun scarf)'), ('3', 'umbreon', '2026-11-24T10:00', '2026-11-30T20:00', 'Umbreon (moon scarf)'),
-  ('s3', 'prinplup', *NOW, 'Shadow Prinplup'), ('s3', 'piloswine', *NOW, 'Shadow Piloswine'), ('s3', 'poliwhirl', *NOW, 'Shadow Poliwhirl'),
-  ('1', 'meowth_alolan', *OLD), ('1', 'misdreavus', *OLD), ('1', 'yamask_galarian', *OLD, 'Yamask (Galarian)'), ('1', 'sandygast', *OLD),
-  ('1', 'pikachu', '2026-11-24T10:00', '2026-11-30T20:00', 'Pikachu (sun crown)'), ('1', 'pikachu', '2026-11-24T10:00', '2026-11-30T20:00', 'Pikachu (moon crown)'),
-  ('s1', 'larvitar', *NOW, 'Shadow Larvitar'), ('s1', 'mudkip', *NOW, 'Shadow Mudkip'), ('s1', 'makuhita', *NOW, 'Shadow Makuhita'), ('s1', 'cranidos', *NOW, 'Shadow Cranidos'),
-  # prosinec 2026 (Tropical Paradise 1.–7. 12., Champions Celebration 8.–14. 12.); Pyukumuku (3★) zatím není v herních datech
+  ('s1', 'dratini', *SEASON, 'Shadow Dratini'), ('s1', 'cacnea', *SEASON, 'Shadow Cacnea'), ('s1', 'inkay', *SEASON, 'Shadow Inkay'),
+  ('s3', 'onix', *SEASON, 'Shadow Onix'), ('s3', 'lapras', *SEASON, 'Shadow Lapras'), ('s3', 'stantler', *SEASON, 'Shadow Stantler'),
+  ('3', 'pyukumuku', '2026-12-01T10:00', '2026-12-07T20:00'),
+  # prosinec 2026 (Tropical Paradise 1.–7. 12., Champions Celebration 8.–14. 12.)
   ('1', 'diglett_alolan', '2026-12-01T10:00', '2026-12-07T20:00'), ('1', 'frillish', '2026-12-01T10:00', '2026-12-07T20:00'), ('1', 'sandygast', '2026-12-01T10:00', '2026-12-07T20:00'),
   ('5', 'regidrago', '2026-12-02T06:00', '2026-12-08T22:00'), ('mega', 'slowbro_mega', '2026-12-02T06:00', '2026-12-08T22:00'),
   ('s5', 'dialga', '2026-12-02T06:00', '2027-01-05T22:00', 'Shadow Dialga'),
@@ -38,15 +28,22 @@ RAIDS = [
   ('5', 'regieleki', '2026-12-09T06:00', '2026-12-15T22:00'),
   ('mega', 'gengar_mega', '2026-12-09T06:00', '2026-12-15T22:00'),
   ('5', 'ho_oh', '2026-12-16T06:00', '2026-12-22T22:00'), ('mega', 'skarmory_mega', '2026-12-16T06:00', '2026-12-22T22:00'),
+  # Clone Special Raid Day 19. 12. (klony mají stejné staty jako běžní Pokémoni)
+  ('1', 'pikachu', '2026-12-19T06:00', '2026-12-19T21:00', 'Clone Pikachu'), ('3', 'venusaur', '2026-12-19T06:00', '2026-12-19T21:00', 'Clone Venusaur'),
+  ('3', 'charizard', '2026-12-19T06:00', '2026-12-19T21:00', 'Clone Charizard'), ('3', 'blastoise', '2026-12-19T06:00', '2026-12-19T21:00', 'Clone Blastoise'),
+  ('5', 'mewtwo_armored', '2026-12-19T14:00', '2026-12-19T17:00', 'Armored Mewtwo'),
+  # Winter Holiday 22.–28. 12.
+  ('1', 'dedenne', '2026-12-22T10:00', '2026-12-28T20:00', 'Dedenne (sváteční kostým)'), ('1', 'wooloo', '2026-12-22T10:00', '2026-12-28T20:00', 'Wooloo (sváteční kostým)'),
+  ('1', 'rolycoly', '2026-12-22T10:00', '2026-12-28T20:00'),
+  ('3', 'sudowoodo', '2026-12-22T10:00', '2026-12-28T20:00', 'Sudowoodo (sváteční kostým)'), ('3', 'tangrowth', '2026-12-22T10:00', '2026-12-28T20:00', 'Tangrowth (sváteční kostým)'),
+  ('3', 'charjabug', '2026-12-22T10:00', '2026-12-28T20:00', 'Charjabug (sváteční kostým)'), ('3', 'clodsire', '2026-12-22T10:00', '2026-12-28T20:00', 'Clodsire (sváteční kostým)'),
   ('5', 'lugia', '2026-12-23T06:00', '2026-12-29T22:00'), ('mega', 'glalie_mega', '2026-12-23T06:00', '2026-12-29T22:00'),
   ('5', 'tornadus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Tornadus (Therian)'), ('5', 'thundurus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Thundurus (Therian)'),
   ('5', 'landorus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Landorus (Therian)'), ('mega', 'falinks_mega', '2026-12-30T06:00', '2027-01-05T22:00'),
 ]
 MAX = [
   # tier label, id, from, to, name, note
-  ('1★ · Max Monday', 'espurr', '2026-11-23T06:00', '2026-11-29T21:00', 'Dynamax Espurr', 'Týdenní Max Battles 23.–29. 11.'),
   ('3★ · Max Monday', 'cryogonal', '2026-11-30T06:00', '2026-12-06T21:00', 'Dynamax Cryogonal', 'Týdenní Max Battles 30. 11. – 6. 12.'),
-  ('6★ Gigantamax', 'inteleon', '2026-12-05T14:00', '2026-12-05T17:00', 'Gigantamax Inteleon', 'Max Battle Day: debut Gigantamax Inteleona, všechny Power Spoty s Gigantamaxem, 8× Max Particles z Power Spotů, ticket 4,99 USD.'),
   ('3★ · Max Monday', 'deino', '2026-12-07T06:00', '2026-12-13T21:00', 'Dynamax Deino', 'Týdenní Max Battles 7.–13. 12.'),
   ('2★ · Max Monday', 'eevee', '2026-12-14T06:00', '2026-12-20T21:00', 'Dynamax Eevee', 'Týdenní Max Battles 14.–20. 12.'),
   ('Max Monday', 'sandshrew_alolan', '2026-12-21T06:00', '2026-12-27T21:00', 'Dynamax Alolan Sandshrew', 'Debut Dynamax Alolan Sandshrewa, týdenní Max Battles 21.–27. 12. Tier zatím nemáme ověřený, countery počítáme jako pro 3★.'),
