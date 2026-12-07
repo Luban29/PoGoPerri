@@ -48,22 +48,22 @@
    "manual": 1
   },
   {
-   "rank": 8,
+   "name": "PunsiherBlaine",
+   "xp": 1355716202,
+   "manual": 1,
+   "rank": 8
+  },
+  {
+   "rank": 9,
    "name": "AttackMasterCZE",
    "team": "Valor",
    "xp": 1267127602
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Anthei1",
    "team": "Valor",
    "xp": 1018141426
-  },
-  {
-   "rank": 10,
-   "name": "Dalionish",
-   "team": "Valor",
-   "xp": 1000134828
   }
  ],
  "world": [
@@ -693,7 +693,7 @@
  ],
  "world_total": 2970,
  "cz_total": 31,
- "cz_note": "goalman02 a svejdik jsme doplnili ručně podle jejich vlastních údajů, v DataDitto nejsou.",
+ "cz_note": "goalman02, svejdik a PunsiherBlaine jsme doplnili ručně podle jejich vlastních údajů, v DataDitto nejsou.",
  "cz_all": [
   {
    "rank": 1,
@@ -740,157 +740,163 @@
    "manual": 1
   },
   {
-   "rank": 8,
+   "name": "PunsiherBlaine",
+   "xp": 1355716202,
+   "manual": 1,
+   "rank": 8
+  },
+  {
+   "rank": 9,
    "name": "AttackMasterCZE",
    "team": "Valor",
    "xp": 1267127602
   },
   {
-   "rank": 9,
+   "rank": 10,
    "name": "Anthei1",
    "team": "Valor",
    "xp": 1018141426
   },
   {
-   "rank": 10,
+   "rank": 11,
    "name": "Dalionish",
    "team": "Valor",
    "xp": 1000134828
   },
   {
-   "rank": 11,
+   "rank": 12,
    "name": "kobra148",
    "team": "Valor",
    "xp": 908789311
   },
   {
-   "rank": 12,
+   "rank": 13,
    "name": "Otyle",
    "xp": 891153631,
    "manual": 1
   },
   {
-   "rank": 13,
+   "rank": 14,
    "name": "EndYou2569",
    "team": "Mystic",
    "xp": 725305762
   },
   {
-   "rank": 14,
+   "rank": 15,
    "name": "KarasuCosplay",
    "team": "Valor",
    "xp": 615138249
   },
   {
-   "rank": 15,
+   "rank": 16,
    "name": "NiKkOoTin",
    "team": "Instinct",
    "xp": 611988064
   },
   {
-   "rank": 16,
+   "rank": 17,
    "name": "HENYCZ",
    "team": "Mystic",
    "xp": 567862634
   },
   {
-   "rank": 17,
+   "rank": 18,
    "name": "Honzus5",
    "team": "Instinct",
    "xp": 563612869
   },
   {
-   "rank": 18,
+   "rank": 19,
    "name": "LucianoLukin",
    "team": "Instinct",
    "xp": 504656056
   },
   {
-   "rank": 19,
+   "rank": 20,
    "name": "DarkonCZE",
    "team": "Mystic",
    "xp": 499266259
   },
   {
-   "rank": 20,
+   "rank": 21,
    "name": "Dzinysovic",
    "team": "Mystic",
    "xp": 453400290
   },
   {
-   "rank": 21,
+   "rank": 22,
    "name": "TheAlex369",
    "team": "Mystic",
    "xp": 395738035
   },
   {
-   "rank": 22,
+   "rank": 23,
    "name": "Sesnoobhonzo",
    "team": "Valor",
    "xp": 303176063
   },
   {
-   "rank": 23,
+   "rank": 24,
    "name": "BadDamingooGOD",
    "team": "Valor",
    "xp": 303130736
   },
   {
-   "rank": 24,
+   "rank": 25,
    "name": "PierMaty",
    "team": "Valor",
    "xp": 278457626
   },
   {
-   "rank": 25,
+   "rank": 26,
    "name": "Ruuzha",
    "team": "Mystic",
    "xp": 253405815
   },
   {
-   "rank": 26,
+   "rank": 27,
    "name": "PlayForFunKappa",
    "team": "Valor",
    "xp": 228425322
   },
   {
-   "rank": 27,
+   "rank": 28,
    "name": "Eileen151",
    "team": "Mystic",
    "xp": 219830729
   },
   {
-   "rank": 28,
+   "rank": 29,
    "name": "Onyonisko",
    "team": "Instinct",
    "xp": 182945920
   },
   {
-   "rank": 29,
+   "rank": 30,
    "name": "Jury1337",
    "team": "Valor",
    "xp": 134429581
   },
   {
-   "rank": 30,
+   "rank": 31,
    "name": "Marekjemegabuh",
    "team": "Mystic",
    "xp": 58929046
   },
   {
-   "rank": 31,
+   "rank": 32,
    "name": "Vikou999",
    "team": "Instinct",
    "xp": 18300909
   },
   {
-   "rank": 32,
+   "rank": 33,
    "name": "Pyggy007",
    "team": "Valor",
    "xp": 16608874
   },
   {
-   "rank": 33,
+   "rank": 34,
    "name": "Dortikk",
    "team": "Valor",
    "xp": 13496341
