@@ -84,4 +84,5 @@ Záložka `#sin-slavy` ukazuje hráče s nejvíc XP podle [DataDitto](https://da
 (celá první stránka). Data jsou v `docs/data/fame.json`:
 `{"updated": "RRRR-MM-DD", "period": "celkem", "source": "...", "cz": [...], "world": [...]}`, každý hráč
 `{"rank": 1, "name": "…", "team": "Mystic", "xp": 123456789, "level": 80, "place": "Praha"}` (`team`, `level` a `place` jsou nepovinné, `"manual": 1` = hráč doplněný ručně, vysvětlení v `cz_note` / `world_note`).
+`cz_all` drží celý český seznam (DataDitto + ručně doplnění hráči, kteří v DataDitto nejsou), web z něj ukazuje top 10 v `cz`. Pro větší tabulku stačí zvednout `FAME_LIMIT.cz` v `index.html` a vzít víc řádků z `cz_all`.
 Žebříček DataDitto je jen po přihlášení, takže ho Claude čte přes vestavěný prohlížeč desktopové aplikace (v cloudu nejde stáhnout).
