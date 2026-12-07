@@ -1,7 +1,632 @@
 {
- "updated": null,
- "period": "",
+ "updated": "2026-12-07",
+ "period": "celkově",
  "source": "https://dataditto.app/leaderboard",
  "cz": [],
- "world": []
+ "world": [
+  {
+   "rank": 1,
+   "name": "Vantty",
+   "team": "Valor",
+   "xp": 8201483026
+  },
+  {
+   "rank": 2,
+   "name": "JesperF",
+   "team": "Instinct",
+   "xp": 7648229975
+  },
+  {
+   "rank": 3,
+   "name": "DarnDante",
+   "team": "Valor",
+   "xp": 6501089365,
+   "place": "Švédsko"
+  },
+  {
+   "rank": 4,
+   "name": "SixthSense91",
+   "team": "Valor",
+   "xp": 6266958358,
+   "place": "Rakousko"
+  },
+  {
+   "rank": 5,
+   "name": "Ruhzy9",
+   "team": "Instinct",
+   "xp": 5829369418
+  },
+  {
+   "rank": 6,
+   "name": "Acefranzen",
+   "team": "Valor",
+   "xp": 5768144589
+  },
+  {
+   "rank": 7,
+   "name": "Xxateneaxx",
+   "team": "Instinct",
+   "xp": 5648607870
+  },
+  {
+   "rank": 8,
+   "name": "Sojourner1486",
+   "team": "Mystic",
+   "xp": 5423612618
+  },
+  {
+   "rank": 9,
+   "name": "JudyWu105",
+   "team": "Mystic",
+   "xp": 5391730821
+  },
+  {
+   "rank": 10,
+   "name": "MysterRime",
+   "team": "Mystic",
+   "xp": 4894068063
+  },
+  {
+   "rank": 11,
+   "name": "SWOLYMPIAN",
+   "team": "Instinct",
+   "xp": 4651485734,
+   "place": "USA"
+  },
+  {
+   "rank": 12,
+   "name": "PrezesLinda",
+   "team": "Instinct",
+   "xp": 4484397528
+  },
+  {
+   "rank": 13,
+   "name": "SusieBlocker",
+   "team": "Instinct",
+   "xp": 4452163819
+  },
+  {
+   "rank": 14,
+   "name": "Makaytso",
+   "team": "Mystic",
+   "xp": 4291646519
+  },
+  {
+   "rank": 15,
+   "name": "Madmar1976",
+   "team": "Mystic",
+   "xp": 4275542757
+  },
+  {
+   "rank": 16,
+   "name": "PorkChop715",
+   "team": "Valor",
+   "xp": 4189711948
+  },
+  {
+   "rank": 17,
+   "name": "Barside2",
+   "team": "Mystic",
+   "xp": 4024443928,
+   "place": "Švédsko"
+  },
+  {
+   "rank": 18,
+   "name": "Kraigzz",
+   "team": "Instinct",
+   "xp": 4000000000
+  },
+  {
+   "rank": 19,
+   "name": "JakobDaScrub",
+   "team": "Valor",
+   "xp": 3797907564
+  },
+  {
+   "rank": 20,
+   "name": "AaayeMitch",
+   "team": "Mystic",
+   "xp": 3743644711,
+   "place": "USA"
+  },
+  {
+   "rank": 21,
+   "name": "Mivasooo",
+   "team": "Mystic",
+   "xp": 3681099237,
+   "place": "Nizozemsko"
+  },
+  {
+   "rank": 22,
+   "name": "Scraggy017",
+   "team": "Mystic",
+   "xp": 3581915769
+  },
+  {
+   "rank": 23,
+   "name": "00xNEPIx700",
+   "team": "Instinct",
+   "xp": 3563457721
+  },
+  {
+   "rank": 24,
+   "name": "Raikou322",
+   "team": "Instinct",
+   "xp": 3550959008
+  },
+  {
+   "rank": 25,
+   "name": "zTomokari",
+   "team": "Instinct",
+   "xp": 3528698016
+  },
+  {
+   "rank": 26,
+   "name": "ChicoRubio",
+   "team": "Mystic",
+   "xp": 3395086575
+  },
+  {
+   "rank": 27,
+   "name": "shinybluezoo",
+   "team": "Mystic",
+   "xp": 3370732672,
+   "place": "Velká Británie"
+  },
+  {
+   "rank": 28,
+   "name": "PkmnMasterVicty",
+   "team": "Valor",
+   "xp": 3361525288
+  },
+  {
+   "rank": 29,
+   "name": "Wakkie87",
+   "team": "Instinct",
+   "xp": 3313969203
+  },
+  {
+   "rank": 30,
+   "name": "DKdandan",
+   "team": "Mystic",
+   "xp": 3253346294
+  },
+  {
+   "rank": 31,
+   "name": "IIPoseidonll",
+   "team": "Mystic",
+   "xp": 3230319497
+  },
+  {
+   "rank": 32,
+   "name": "Zexltyy",
+   "team": "Instinct",
+   "xp": 3222710462
+  },
+  {
+   "rank": 33,
+   "name": "oOperfidatorOo",
+   "team": "Instinct",
+   "xp": 3215789003,
+   "place": "Francie"
+  },
+  {
+   "rank": 34,
+   "name": "Caporalwarrior",
+   "team": "Mystic",
+   "xp": 3152063188
+  },
+  {
+   "rank": 35,
+   "name": "iButterkuchen",
+   "team": "Instinct",
+   "xp": 3081788237
+  },
+  {
+   "rank": 36,
+   "name": "JuPaWi03",
+   "team": "Valor",
+   "xp": 3068708779
+  },
+  {
+   "rank": 37,
+   "name": "ItsNatuDay",
+   "team": "Mystic",
+   "xp": 3050360467
+  },
+  {
+   "rank": 38,
+   "name": "Bateman59",
+   "team": "Mystic",
+   "xp": 3039800475
+  },
+  {
+   "rank": 39,
+   "name": "Sushiahoyhoy",
+   "team": "Valor",
+   "xp": 3031778197,
+   "place": "USA"
+  },
+  {
+   "rank": 40,
+   "name": "NightfighterZ",
+   "team": "Valor",
+   "xp": 2898537997
+  },
+  {
+   "rank": 41,
+   "name": "CocaDeFreza",
+   "team": "Valor",
+   "xp": 2886114187
+  },
+  {
+   "rank": 42,
+   "name": "Trdf53",
+   "team": "Mystic",
+   "xp": 2863702340
+  },
+  {
+   "rank": 43,
+   "name": "CookedArt",
+   "team": "Valor",
+   "xp": 2861827494
+  },
+  {
+   "rank": 44,
+   "name": "kkkkden",
+   "team": "Valor",
+   "xp": 2860767425
+  },
+  {
+   "rank": 45,
+   "name": "Destiny",
+   "team": "Valor",
+   "xp": 2842944000
+  },
+  {
+   "rank": 46,
+   "name": "Lennart897",
+   "team": "Instinct",
+   "xp": 2816928488
+  },
+  {
+   "rank": 47,
+   "name": "ScottRomano",
+   "team": "Mystic",
+   "xp": 2789552772,
+   "place": "Kanada"
+  },
+  {
+   "rank": 48,
+   "name": "Shinyred40",
+   "team": "Valor",
+   "xp": 2781974542
+  },
+  {
+   "rank": 49,
+   "name": "SirPurpleAlot",
+   "team": "Mystic",
+   "xp": 2753307695
+  },
+  {
+   "rank": 50,
+   "name": "atu081081",
+   "team": "Mystic",
+   "xp": 2746099479
+  },
+  {
+   "rank": 51,
+   "name": "206Pixzals",
+   "team": "Instinct",
+   "xp": 2727361756
+  },
+  {
+   "rank": 52,
+   "name": "KeldeoSH",
+   "team": "Mystic",
+   "xp": 2725015694,
+   "place": "Francie"
+  },
+  {
+   "rank": 53,
+   "name": "AdonisCreatus",
+   "team": "Mystic",
+   "xp": 2695432153
+  },
+  {
+   "rank": 54,
+   "name": "clickergame",
+   "team": "Instinct",
+   "xp": 2683955558,
+   "place": "Německo"
+  },
+  {
+   "rank": 55,
+   "name": "AliBaburt",
+   "team": "Mystic",
+   "xp": 2683522113
+  },
+  {
+   "rank": 56,
+   "name": "Sluft",
+   "team": "Mystic",
+   "xp": 2682755661,
+   "place": "Německo"
+  },
+  {
+   "rank": 57,
+   "name": "AppareMeitantei",
+   "team": "Instinct",
+   "xp": 2665103745
+  },
+  {
+   "rank": 58,
+   "name": "Hu8ertL",
+   "team": "Valor",
+   "xp": 2639910656
+  },
+  {
+   "rank": 59,
+   "name": "7Alvinmkch",
+   "team": "Instinct",
+   "xp": 2613807709,
+   "place": "Švýcarsko"
+  },
+  {
+   "rank": 60,
+   "name": "NnisseO",
+   "team": "Valor",
+   "xp": 2602555349,
+   "place": "Švédsko"
+  },
+  {
+   "rank": 61,
+   "name": "TheManyNames",
+   "team": "Valor",
+   "xp": 2596946923
+  },
+  {
+   "rank": 62,
+   "name": "Masterman1966",
+   "team": "Mystic",
+   "xp": 2570151248
+  },
+  {
+   "rank": 63,
+   "name": "JimmyNamikaze",
+   "team": "Instinct",
+   "xp": 2563713255
+  },
+  {
+   "rank": 64,
+   "name": "xxawotuurxx",
+   "team": "Valor",
+   "xp": 2510854190
+  },
+  {
+   "rank": 65,
+   "name": "StormySparrow",
+   "team": "Valor",
+   "xp": 2503391628,
+   "place": "Kanada"
+  },
+  {
+   "rank": 66,
+   "name": "ahphang69420",
+   "team": "Mystic",
+   "xp": 2480710571
+  },
+  {
+   "rank": 67,
+   "name": "JessaBuu",
+   "team": "Mystic",
+   "xp": 2480625179
+  },
+  {
+   "rank": 68,
+   "name": "tkd3a",
+   "team": "Instinct",
+   "xp": 2463975195
+  },
+  {
+   "rank": 69,
+   "name": "MrAvalanche",
+   "team": "Instinct",
+   "xp": 2444310379,
+   "place": "Velká Británie"
+  },
+  {
+   "rank": 70,
+   "name": "Chrissybaby1965",
+   "team": "Mystic",
+   "xp": 2413193511,
+   "place": "Irsko"
+  },
+  {
+   "rank": 71,
+   "name": "funjim",
+   "team": "Instinct",
+   "xp": 2408577818
+  },
+  {
+   "rank": 72,
+   "name": "Mohawkh",
+   "team": "Valor",
+   "xp": 2398844116
+  },
+  {
+   "rank": 73,
+   "name": "TheGBench",
+   "team": "Instinct",
+   "xp": 2374154527
+  },
+  {
+   "rank": 74,
+   "name": "wizardzik9",
+   "team": "Instinct",
+   "xp": 2362353162
+  },
+  {
+   "rank": 75,
+   "name": "blumenfrank",
+   "team": "Mystic",
+   "xp": 2347260621
+  },
+  {
+   "rank": 76,
+   "name": "MeGotsThis",
+   "team": "Mystic",
+   "xp": 2343680562,
+   "place": "USA"
+  },
+  {
+   "rank": 77,
+   "name": "Amega42",
+   "team": "Mystic",
+   "xp": 2315146914
+  },
+  {
+   "rank": 78,
+   "name": "Sulreaper",
+   "team": "Mystic",
+   "xp": 2300493201
+  },
+  {
+   "rank": 79,
+   "name": "AverageDanext",
+   "team": "Instinct",
+   "xp": 2299637673
+  },
+  {
+   "rank": 80,
+   "name": "33M3wTw01ce",
+   "team": "Instinct",
+   "xp": 2267373579,
+   "place": "Velká Británie"
+  },
+  {
+   "rank": 81,
+   "name": "Casgroenigen05",
+   "team": "Valor",
+   "xp": 2264943493,
+   "place": "Nizozemsko"
+  },
+  {
+   "rank": 82,
+   "name": "Nicholasdden",
+   "team": "Valor",
+   "xp": 2244829701
+  },
+  {
+   "rank": 83,
+   "name": "GarchampionBlue",
+   "team": "Mystic",
+   "xp": 2222156722
+  },
+  {
+   "rank": 84,
+   "name": "MoseMich",
+   "team": "Mystic",
+   "xp": 2214311526
+  },
+  {
+   "rank": 85,
+   "name": "L8KER89",
+   "team": "Instinct",
+   "xp": 2210383534,
+   "place": "USA"
+  },
+  {
+   "rank": 86,
+   "name": "cpaunov",
+   "team": "Instinct",
+   "xp": 2206691715,
+   "place": "USA"
+  },
+  {
+   "rank": 87,
+   "name": "Arthur2486",
+   "team": "Mystic",
+   "xp": 2196772449
+  },
+  {
+   "rank": 88,
+   "name": "PugWaffles11",
+   "team": "Mystic",
+   "xp": 2190314196
+  },
+  {
+   "rank": 89,
+   "name": "Gecko168",
+   "team": "Instinct",
+   "xp": 2188328948
+  },
+  {
+   "rank": 90,
+   "name": "0382hinodamus",
+   "team": "Valor",
+   "xp": 2175840216
+  },
+  {
+   "rank": 91,
+   "name": "AivarasKa",
+   "team": "Instinct",
+   "xp": 2174450783
+  },
+  {
+   "rank": 92,
+   "name": "lnumakii",
+   "team": "Valor",
+   "xp": 2163607358
+  },
+  {
+   "rank": 93,
+   "name": "TheJamaicanJew",
+   "team": "Valor",
+   "xp": 2160756332
+  },
+  {
+   "rank": 94,
+   "name": "Tazstar84",
+   "team": "Valor",
+   "xp": 2158127385
+  },
+  {
+   "rank": 95,
+   "name": "YellowFlash435",
+   "team": "Instinct",
+   "xp": 2157619904
+  },
+  {
+   "rank": 96,
+   "name": "D0YOUEVENG0BR0",
+   "team": "Instinct",
+   "xp": 2156454326
+  },
+  {
+   "rank": 97,
+   "name": "ItsJohn1993",
+   "team": "Mystic",
+   "xp": 2114545563
+  },
+  {
+   "rank": 98,
+   "name": "WarlordSeb",
+   "team": "Mystic",
+   "xp": 2109084197
+  },
+  {
+   "rank": 99,
+   "name": "Jaytheunderdog",
+   "team": "Instinct",
+   "xp": 2103199085
+  },
+  {
+   "rank": 100,
+   "name": "UniterOfWorlds",
+   "team": "Mystic",
+   "xp": 2103073424
+  }
+ ],
+ "world_total": 2970
 }
