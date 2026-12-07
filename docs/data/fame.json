@@ -2,7 +2,68 @@
  "updated": "2026-12-07",
  "period": "celkově",
  "source": "https://dataditto.app/leaderboard",
- "cz": [],
+ "cz": [
+  {
+   "rank": 1,
+   "name": "069Piperperri",
+   "team": "Mystic",
+   "xp": 2093030303
+  },
+  {
+   "rank": 2,
+   "name": "patrikkamo",
+   "team": "Mystic",
+   "xp": 1757053336
+  },
+  {
+   "rank": 3,
+   "name": "Fildav",
+   "team": "Valor",
+   "xp": 1753454195
+  },
+  {
+   "rank": 4,
+   "name": "BlakkStan",
+   "team": "Instinct",
+   "xp": 1674230448
+  },
+  {
+   "rank": 5,
+   "name": "Pustnox",
+   "team": "Valor",
+   "xp": 1516615052
+  },
+  {
+   "rank": 6,
+   "name": "AttackMasterCZE",
+   "team": "Valor",
+   "xp": 1267127602
+  },
+  {
+   "rank": 7,
+   "name": "Anthei1",
+   "team": "Valor",
+   "xp": 1018141426
+  },
+  {
+   "rank": 8,
+   "name": "Dalionish",
+   "team": "Valor",
+   "xp": 1000134828
+  },
+  {
+   "rank": 9,
+   "name": "kobra148",
+   "team": "Valor",
+   "xp": 908789311
+  },
+  {
+   "rank": 10,
+   "name": "EndYou2569",
+   "team": "Mystic",
+   "xp": 725305762
+  }
+ ],
  "world": [
   {
    "rank": 1,
@@ -628,5 +689,6 @@
    "xp": 2103073424
   }
  ],
- "world_total": 2970
+ "world_total": 2970,
+ "cz_total": 31
 }
