@@ -1367,13 +1367,13 @@ function openPveDetail(ctx, id) {
 }
 
 /* ---------- SIN SLAVY ---------- */
-var FAME_LIMIT = { cz: 10, world: 100 };
+var FAME_LIMIT = { cz: 100, world: 100 };
 function renderFame(d) {
   var o = $('fOut');
   if (!d) { o.innerHTML = '<p class="note">Žebříček se nepodařilo načíst. Zkus stránku obnovit.</p>'; return; }
   var u = (d.updated || '').split('-');
   $('fStamp').textContent = 'Žebříček XP' + (d.period ? ' · ' + d.period : '') + (u.length === 3 ? ' · stav k ' + (+u[2]) + '. ' + (+u[1]) + '. ' + u[0] : '');
-  o.innerHTML = [['cz', 'Česko', 'top 10'], ['world', 'Svět', 'top 100']].map(function (k) {
+  o.innerHTML = [['cz', 'Česko', 'od 1 mld. XP'], ['world', 'Svět', 'top 100']].map(function (k) {
     var rows = (d[k[0]] || []).slice(0, FAME_LIMIT[k[0]]);
     var body = rows.length ? rows.map(function (r) {
       var cc = /^[a-z]{2}$/.test(r.cc || '') ? r.cc : '', tm = /^(mystic|valor|instinct)$/i.test(r.team || '') ? r.team.toLowerCase() : '';

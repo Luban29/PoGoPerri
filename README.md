@@ -80,10 +80,9 @@ takže stačí upravit seznam bossů. Detail counteru: `#raid-<tier><bossId bez 
 
 ## Síň slávy
 
-Záložka `#sin-slavy` ukazuje hráče s nejvíc XP: Česko top 10 a Svět top 100. U hráče je jen jméno, vlajka státu, tým a XP.
+Záložka `#sin-slavy` ukazuje hráče s nejvíc XP: Česko (všichni s aspoň 1 miliardou XP) a Svět top 100. U hráče je jen jméno, vlajka státu, tým a XP.
 Data jsou v `docs/data/fame.json`: `{"updated": "RRRR-MM-DD", "period": "celkově", "cz": [...], "world": [...], "cz_all": [...]}`,
 každý hráč `{"rank": 1, "name": "…", "team": "Mystic", "cc": "cz", "xp": 123456789}` (`team` je Mystic/Valor/Instinct,
 `cc` kód státu podle ISO 3166, oba nepovinné; `"manual": 1` značí ručně doplněného hráče a na webu se neukazuje).
 Vlajky jsou v `docs/flags/<cc>.svg` (flag-icons 7.5.0, MIT): u nového státu přidej jeho SVG z `flag-icons/flags/4x3/`.
-`cz_all` drží celý český seznam, web z něj ukazuje top 10 v `cz`. Pro větší tabulku stačí zvednout `FAME_LIMIT.cz` v `index.html`
-a vzít víc řádků z `cz_all`. Zdroj: DataDitto (jen po přihlášení, kopíruje majitel webu) a hráči, kteří XP pošlou sami.
+`cz_all` drží celý český seznam, do `cz` (to ukazuje web) patří všichni z `cz_all` s `xp` ≥ 1 000 000 000. Zdroj: DataDitto (jen po přihlášení, kopíruje majitel webu) a hráči, kteří XP pošlou sami.
