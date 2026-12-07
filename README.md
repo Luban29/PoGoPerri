@@ -77,3 +77,11 @@ Detail: `#pvp-megagreat-sableye_mega`.
 `cd src && python3 bosses.py` zapíše `docs/data/bosses.json`: aktuální raid bosse všech tierů (1★, 3★, 5★, Mega, Shadow 1★/3★/5★)
 s daty, Max Battle bosse a seznam Dynamax/Gigantamax Pokémonů. Countery počítá prohlížeč z `pve.json` (stejný vzorec jako `dps.py`),
 takže stačí upravit seznam bossů. Detail counteru: `#raid-<tier><bossId bez _>-<speciesId>`, např. `#raid-5darkrai-lucario_mega`.
+
+## Síň slávy
+
+Záložka `#sin-slavy` ukazuje hráče s nejvíc XP podle [DataDitto](https://dataditto.app/leaderboard): Česko top 10 a Svět top 100
+(celá první stránka). Data jsou v `docs/data/fame.json`:
+`{"updated": "RRRR-MM-DD", "period": "celkem", "source": "...", "cz": [...], "world": [...]}`, každý hráč
+`{"rank": 1, "name": "…", "team": "Mystic", "xp": 123456789, "level": 80, "place": "Praha"}` (`team`, `level` a `place` jsou nepovinné).
+Žebříček DataDitto je jen po přihlášení, takže ho Claude čte přes vestavěný prohlížeč desktopové aplikace (v cloudu nejde stáhnout).
