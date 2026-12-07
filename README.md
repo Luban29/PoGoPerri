@@ -80,9 +80,10 @@ takže stačí upravit seznam bossů. Detail counteru: `#raid-<tier><bossId bez 
 
 ## Síň slávy
 
-Záložka `#sin-slavy` ukazuje hráče s nejvíc XP podle [DataDitto](https://dataditto.app/leaderboard): Česko top 10 a Svět top 100
-(celá první stránka). Data jsou v `docs/data/fame.json`:
-`{"updated": "RRRR-MM-DD", "period": "celkem", "source": "...", "cz": [...], "world": [...]}`, každý hráč
-`{"rank": 1, "name": "…", "team": "Mystic", "xp": 123456789, "level": 80, "place": "Praha"}` (`team`, `level` a `place` jsou nepovinné, `"manual": 1` = hráč doplněný ručně, vysvětlení v `cz_note` / `world_note`).
-`cz_all` drží celý český seznam (DataDitto + ručně doplnění hráči, kteří v DataDitto nejsou), web z něj ukazuje top 10 v `cz`. Pro větší tabulku stačí zvednout `FAME_LIMIT.cz` v `index.html` a vzít víc řádků z `cz_all`.
-Žebříček DataDitto je jen po přihlášení, takže ho Claude čte přes vestavěný prohlížeč desktopové aplikace (v cloudu nejde stáhnout).
+Záložka `#sin-slavy` ukazuje hráče s nejvíc XP: Česko top 10 a Svět top 100. U hráče je jen jméno, vlajka státu, tým a XP.
+Data jsou v `docs/data/fame.json`: `{"updated": "RRRR-MM-DD", "period": "celkově", "cz": [...], "world": [...], "cz_all": [...]}`,
+každý hráč `{"rank": 1, "name": "…", "team": "Mystic", "cc": "cz", "xp": 123456789}` (`team` je Mystic/Valor/Instinct,
+`cc` kód státu podle ISO 3166, oba nepovinné; `"manual": 1` značí ručně doplněného hráče a na webu se neukazuje).
+Vlajky jsou v `docs/flags/<cc>.svg` (flag-icons 7.5.0, MIT): u nového státu přidej jeho SVG z `flag-icons/flags/4x3/`.
+`cz_all` drží celý český seznam, web z něj ukazuje top 10 v `cz`. Pro větší tabulku stačí zvednout `FAME_LIMIT.cz` v `index.html`
+a vzít víc řádků z `cz_all`. Zdroj: DataDitto (jen po přihlášení, kopíruje majitel webu) a hráči, kteří XP pošlou sami.

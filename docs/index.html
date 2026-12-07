@@ -135,10 +135,23 @@ a.tr.link:hover{background:#FFF3D6;color:var(--text)}
 .corow .num small{font-family:inherit;font-size:11px}
 
 /* sin slavy */
-.fame .corow .num{white-space:nowrap}
-.fame .corow > span:nth-child(2){min-width:0}
-.fame .corow b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.fame .corow .num{font-size:15px}
+.frow{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 16px;border-top:1.5px solid var(--grid);background:var(--surface2)}
+.frow:first-child{border-top:0}
+.frank{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--pixel);font-size:13px;font-weight:800;background:var(--surface)}
+.frow.p1 .frank{background:#F5C542}.frow.p2 .frank{background:#D7DAE0}.frow.p3 .frank{background:#E3A46E}
+.fwho{min-width:0;display:flex;flex-direction:column;gap:4px}
+.fname{display:flex;align-items:center;gap:8px;min-width:0}
+.fname b{font-size:15.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.flag{flex:none;width:20px;height:15px;border-radius:3px;background:center/cover no-repeat;box-shadow:0 0 0 1.5px var(--line)}
+.fteam{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:1px 8px;border-radius:999px;border:2px solid var(--line);line-height:1.4}
+.fteam.mystic{background:#3B82F6;color:#fff}.fteam.valor{background:#E5484D;color:#fff}.fteam.instinct{background:#F5C542;color:var(--line)}
+.fxp{text-align:right;font-family:var(--pixel);font-size:15px;font-weight:700;white-space:nowrap;line-height:1.2}
+.fxp small{display:block;font-family:var(--body);font-size:11px;font-weight:700;color:var(--muted)}
+@media (max-width:520px){
+  .frow{grid-template-columns:30px minmax(0,1fr) auto;grid-template-areas:"rank name name" "rank team xp";row-gap:6px;padding:10px 14px}
+  .frank{grid-area:rank}.fwho{display:contents}.fname{grid-area:name}.fteam{grid-area:team;justify-self:start;align-self:center}
+  .fxp{grid-area:xp;align-self:center;font-size:14px}.fxp small{display:inline;margin-left:4px}
+}
 .fame .corow .rank{font-family:var(--pixel);font-size:17px;text-align:center}
 .fame .corow:nth-child(-n+3) .rank{color:var(--line)}
 
@@ -521,7 +534,7 @@ footer .wrap{padding:28px 24px;display:flex;flex-wrap:wrap;justify-content:space
   <div>
     <p class="eyebrow" id="fStamp">Žebříček XP</p>
     <h2 class="h2" id="h-fame" style="margin-top:12px">Síň slávy</h2>
-    <p class="lead" style="margin-top:10px">Hráči s nejvíc XP podle <a href="https://dataditto.app/" rel="noopener">DataDitto</a>. Do žebříčku se dostane jen ten, kdo do DataDitto sám nahrává screenshoty svých statistik, takže to není kompletní seznam všech hráčů.</p>
+    <p class="lead" style="margin-top:10px">Hráči s nejvíc XP v Česku a ve světě.</p>
   </div>
   <div class="qgrid" id="fOut"></div>
 </section>
@@ -1363,11 +1376,12 @@ function renderFame(d) {
   o.innerHTML = [['cz', 'Česko', 'top 10'], ['world', 'Svět', 'top 100']].map(function (k) {
     var rows = (d[k[0]] || []).slice(0, FAME_LIMIT[k[0]]);
     var body = rows.length ? rows.map(function (r) {
-      return '<div class="corow"><span class="rank">' + esc(r.rank || '') + '</span><span><b title="' + esc(r.name || '') + '">' + esc(r.name || '') + (r.manual ? ' *' : '') + '</b>' +
-        (r.team || r.place || r.level ? '<small>' + [r.team ? esc(r.team) : '', r.level ? 'level ' + esc(r.level) : '', r.place ? esc(r.place) : ''].filter(Boolean).join(' · ') + '</small>' : '') +
-        '</span><span class="num">' + (typeof r.xp === 'number' ? r.xp.toLocaleString('cs-CZ') : '–') + '<small>XP</small></span></div>';
-    }).join('') : '<p class="note" style="padding:12px 18px">Žebříček zatím chybí, doplníme ho z DataDitto.</p>';
-    if (rows.length && d[k[0] + '_note']) body += '<p class="note" style="padding:10px 18px;margin:0;border-top:1.5px solid var(--grid)">* ' + esc(d[k[0] + '_note']) + '</p>';
+      var cc = /^[a-z]{2}$/.test(r.cc || '') ? r.cc : '', tm = /^(mystic|valor|instinct)$/i.test(r.team || '') ? r.team.toLowerCase() : '';
+      return '<div class="frow' + (r.rank <= 3 ? ' p' + r.rank : '') + '"><span class="frank">' + esc(r.rank || '') + '</span>' +
+        '<span class="fwho"><span class="fname">' + (cc ? '<i class="flag" style="background-image:url(flags/' + cc + '.svg)" aria-hidden="true"></i>' : '') +
+        '<b title="' + esc(r.name || '') + '">' + esc(r.name || '') + '</b></span>' + (tm ? '<span class="fteam ' + tm + '">' + esc(r.team) + '</span>' : '') + '</span>' +
+        '<span class="fxp">' + (typeof r.xp === 'number' ? r.xp.toLocaleString('cs-CZ') : '–') + '<small>XP</small></span></div>';
+    }).join('') : '<p class="note" style="padding:12px 18px">Žebříček zatím chybí.</p>';
     return '<div class="card qcard fame"><div class="qhd"><h3>' + k[1] + '</h3><span>' + k[2] + '</span></div>' + body + '</div>';
   }).join('');
 }
