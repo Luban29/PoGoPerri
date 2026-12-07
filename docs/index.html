@@ -1363,10 +1363,11 @@ function renderFame(d) {
   o.innerHTML = [['cz', 'Česko', 'top 10'], ['world', 'Svět', 'top 100']].map(function (k) {
     var rows = (d[k[0]] || []).slice(0, FAME_LIMIT[k[0]]);
     var body = rows.length ? rows.map(function (r) {
-      return '<div class="corow"><span class="rank">' + esc(r.rank || '') + '</span><span><b title="' + esc(r.name || '') + '">' + esc(r.name || '') + '</b>' +
+      return '<div class="corow"><span class="rank">' + esc(r.rank || '') + '</span><span><b title="' + esc(r.name || '') + '">' + esc(r.name || '') + (r.manual ? ' *' : '') + '</b>' +
         (r.team || r.place || r.level ? '<small>' + [r.team ? esc(r.team) : '', r.level ? 'level ' + esc(r.level) : '', r.place ? esc(r.place) : ''].filter(Boolean).join(' · ') + '</small>' : '') +
         '</span><span class="num">' + (typeof r.xp === 'number' ? r.xp.toLocaleString('cs-CZ') : '–') + '<small>XP</small></span></div>';
     }).join('') : '<p class="note" style="padding:12px 18px">Žebříček zatím chybí, doplníme ho z DataDitto.</p>';
+    if (rows.length && d[k[0] + '_note']) body += '<p class="note" style="padding:10px 18px;margin:0;border-top:1.5px solid var(--grid)">* ' + esc(d[k[0] + '_note']) + '</p>';
     return '<div class="card qcard fame"><div class="qhd"><h3>' + k[1] + '</h3><span>' + k[2] + '</span></div>' + body + '</div>';
   }).join('');
 }
