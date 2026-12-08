@@ -38,6 +38,9 @@ RAIDS = [
   ('3', 'sudowoodo', '2026-12-22T10:00', '2026-12-28T20:00', 'Sudowoodo (sváteční kostým)'), ('3', 'tangrowth', '2026-12-22T10:00', '2026-12-28T20:00', 'Tangrowth (sváteční kostým)'),
   ('3', 'charjabug', '2026-12-22T10:00', '2026-12-28T20:00', 'Charjabug (sváteční kostým)'), ('3', 'clodsire', '2026-12-22T10:00', '2026-12-28T20:00', 'Clodsire (sváteční kostým)'),
   ('5', 'lugia', '2026-12-23T06:00', '2026-12-29T22:00'), ('mega', 'glalie_mega', '2026-12-23T06:00', '2026-12-29T22:00'),
+  # Nový rok 2027 (29. 12. – 4. 1.)
+  ('1', 'pikachu', '2026-12-29T10:00', '2027-01-04T20:00', 'Pikachu (cylindr)'), ('1', 'jigglypuff', '2026-12-29T10:00', '2027-01-04T20:00', 'Jigglypuff (mašle)'),
+  ('1', 'hoothoot', '2026-12-29T10:00', '2027-01-04T20:00', 'Hoothoot (novoroční kostým)'),
   ('5', 'tornadus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Tornadus (Therian)'), ('5', 'thundurus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Thundurus (Therian)'),
   ('5', 'landorus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Landorus (Therian)'), ('mega', 'falinks_mega', '2026-12-30T06:00', '2027-01-05T22:00'),
 ]

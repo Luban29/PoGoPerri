@@ -44,7 +44,7 @@ TIER = {'1-Star Raids': '1', '3-Star Raids': '3', '5-Star Raids': '5', 'Mega Rai
 sd = load('gm/sd_raids.json')
 log = []
 if sd:
-    live = set()
+    live = set(); lagging = False
     for r in sd:
         t = TIER.get(r['tier']); name = r['name']
         if not t: continue
@@ -54,11 +54,14 @@ if sd:
         if not sid: log.append('neznámý raid boss: ' + r['name']); continue
         live.add((t, sid))
         cur = [b for b in BS['raids'] if b['t'] == t and b['id'] == sid and local(b['a']) <= NOW < local(b['b'])]
+        # Leek Duck občas ještě den dva po konci eventu uvádí jeho bosse: ručně ukončeného bosse znovu nepřidávej
+        stale = [b for b in BS['raids'] if b['t'] == t and b['id'] == sid and not b.get('auto') and NOW - timedelta(days=2) <= local(b['b']) <= NOW]
+        if stale and not cur: lagging = True; log.append('Leek Duck ještě uvádí skončeného bosse (přeskočeno): ' + r['name']); continue
         if not cur:
             BS['raids'].append({'t': t, 'id': sid, 'n': ('Shadow ' if shadow else '') + IDS[sid][1], 'a': NOW.strftime(FMT),
                                 'b': (NOW + timedelta(days=7)).strftime('%Y-%m-%dT22:00'), 'auto': 1})
             log.append('nový raid boss: ' + r['name'])
-    if live:  # bossové, kteří podle Leek Duck v raidech už nejsou
+    if live and not lagging:  # bossové, kteří podle Leek Duck v raidech už nejsou (ne, když Leek Duck ještě ukazuje starou rotaci)
         for b in BS['raids']:
             if local(b['a']) <= NOW < local(b['b']) and (b['t'], b['id']) not in live and local(b['a']) < NOW - timedelta(hours=12):
                 b['b'] = NOW.strftime(FMT); log.append('konec raidu: ' + b['n'])

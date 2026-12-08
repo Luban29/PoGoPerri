@@ -1,6 +1,6 @@
 # Události pro záložku "Události" -> docs/data/events.json
 # Časy jsou místní (jak je udává hra), u GO Battle League a Global Challenge přepočtené z PT/PST na SEČ.
-# Zdroje: Leek Duck, pokemongo.com, Pokémon GO Hub, Dittobase (stav k 6. 12. 2026).
+# Zdroje: Leek Duck, pokemongo.com, Pokémon GO Hub, Dittobase (stav k 8. 12. 2026).
 # 6. 12.: Clone Special Raid Day, Winter Holiday a Chingling Hatch Day podle pokemongo.com, Pokémon GO Hub a Dittobase
 # (stránky Leek Duck nebyly dostupné, časy a bossové ověřené přes ScrapedDuck).
 import json
@@ -123,11 +123,20 @@ ev(id="tropical-paradise", cat="event", title="Tropical Paradise", start="2026-1
    ], src="https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/")
 
 ev(id="go-pass-dec", cat="event", title="GO Pass: December", start="2026-12-01T10:00", end="2027-01-05T10:00",
-   summary="Měsíční GO Pass na prosinec s encounterem Kyurema.",
-   sections=[dict(h="Co víme", list=["Dostaneš ho automaticky v út 1. 12. 10:00, body sbírej do út 5. 1. 2027 10:00.",
-       "Odměny: encounter s Kyuremem, s Deluxe navíc Timed Incubator. Cena Deluxe zatím neoznámena.",
-       "Listopadový GO Pass (Groudon) končí 1. 12. 10:00, odměny z něj vyzvedni do čt 3. 12. 10:00."])],
-   src="https://pokemongohub.net/post/event/pokemon-go-december-2026-events/")
+   summary="Měsíční GO Pass na prosinec s encounterem Kyurema, Deluxe s Timed Incubatorem.",
+   sections=[
+     dict(h="Termíny", list=["Dostaneš ho automaticky v út 1. 12. 10:00, body sbírej do út 5. 1. 2027 10:00.",
+       "So 2. 1. 0:00 – ne 3. 1. 23:59: bez denního limitu GO Points.",
+       "Nevyzvednuté odměny propadnou čt 7. 1. 10:00."]),
+     dict(h="Odměny", list=["Zdarma: encounter s Kyuremem, Rare Candy XL, Premium Battle Pass, Lucky Egg a další.",
+       "Deluxe navíc: Timed Incubator (Rank 20), Super Incubator a další encountery.",
+       "Timed Incubator je neomezený a platí do út 12. 1. 2027 10:00. Vajíčko, které se do té doby nevylíhne, se přesune do jednorázového inkubátoru."]),
+     dict(h="Bonusy za milníky", list=["Rank 1: víc XP za zvýšení Friendship levelu, 2× Friendship bonus k damage v raidech.",
+       "Rank 25: až 40 dárků denně, až 125 z Photo Disců, +10 míst na dárky v batohu (s Deluxe 50 / 150 / +20).",
+       "Rank 50: 2× delší Daily Adventure Incense.", "Rank 75: víc XP a Stardust za líhnutí vajíček."]),
+     dict(h="Cena", list=["Deluxe 7,99 USD, Deluxe + 10 ranků 9,99 USD. Upgradovat můžeš kdykoli a odměny za už dosažené ranky si vyzvedneš.",
+       "Ve Web Storu dárek k nákupu (Ultra Bally, Max Revive, Max Potion, Premium Battle Pass)."])],
+   src="https://pokemongo.com/news/go-pass-december-2026")
 
 ev(id="regidrago-dec", bosses=[["raid","5","regidrago"]], cat="raid", title="5★ raidy: Regidrago", start="2026-12-02T06:00", end="2026-12-08T22:00",
    summary="Regidrago v 5★ raidech, Raid Hour st 2. 12. 18–19.",
@@ -330,10 +339,22 @@ ev(id="hatch-day-dec", cat="event", title="Chingling Hatch Day", start="2026-12-
        "Za dokončení Super Incubator, 5 000 XP a 5 000 Stardust. Dokončit do 17:00."])],
    src="https://pokemongo.com/news/chingling-hatch-day-2026")
 
-ev(id="new-years-2027", cat="event", title="Nový rok 2027", start="2026-12-29T10:00", end="2027-01-04T20:00",
-   summary="Novoroční event. Podrobnosti zatím neoznámeny.",
-   sections=[dict(h="Co víme", list=["Út 29. 12. 10:00 – po 4. 1. 20:00.", "Bonusy, Pokémoni a úkoly zatím neoznámeno."])],
-   src="https://leekduck.com/events/new-years-2027/")
+ev(id="new-years-2027", cat="event", title="Nový rok 2027", start="2026-12-29T10:00", end="2027-01-04T20:00", featured=1,
+   summary="Timed Research s volbou cesty, Pikachu v cylindru v raidech, baby Pokémoni ve 2 km vajíčkách a vyšší limit Lucky Trade.",
+   sections=[
+     dict(h="Timed Research s volbou cesty", list=["Vyber si jednu ze tří cest, podle ní dostaneš část úkolů a encounterů:",
+       "Házej Curveballs: Abra, Galarian Mr. Mime a další.", "Toč PokéStopy: Aipom, Gardevoir a další.",
+       "Chytej s Berries: Mamoswine, Popplio a další.",
+       "Odměny: XP, Stardust, Rare Candy a Rare Candy XL. Dokonči a vyzvedni do po 4. 1. 20:00."]),
+     dict(h="Field Research", list=["Eventové úkoly za 2 027 Stardust nebo encounter s Abrou, Aipomem nebo Popplio. Konkrétní úkoly zatím neoznámeno."]),
+     dict(h="Raidy", groups=[["1★", [["Pikachu (cylindr)", 0], ["Jigglypuff (mašle)", 0], ["Hoothoot (novoroční kostým)", 0]]]]),
+     dict(h="2 km vajíčka", mons=[[m, 0] for m in ["Pichu", "Cleffa", "Igglybuff", "Togepi", "Tyrogue", "Smoochum", "Elekid", "Magby", "Azurill",
+       "Wynaut", "Budew", "Chingling", "Bonsly", "Happiny", "Munchlax", "Riolu", "Mantyke", "Toxel"]]),
+     dict(h="Lucky Trade", list=["Od 29. 12. (19:00 SEČ) se limit zaručených Lucky Pokémonů zvedá ze 45 na 55.",
+       "Pokémoni chycení v roce 2021 a dřív jsou při tradu zaručeně Lucky, dokud limit nevyčerpáš."]),
+     dict(h="Avatar shop", list=["Zdarma: New Year’s 2027 Suit Top a New Year’s 2027 Jacket Top."]),
+     dict(h="Další", list=["Ohňostroje a novoroční výzdoba ve hře."])],
+   src="https://pokemongo.com/news/new-years-2027")
 
 ev(id="gbl-dd-5", cat="gbl", title="GBL: Great, Ultra a Master League: Mega Edition", start="2026-12-29T22:00", end="2027-01-05T22:00",
    summary="Všechny tři Mega Edition ligy najednou.",
@@ -431,7 +452,7 @@ WEEKLY = [["Úterý", "Showcase Tuesday", "Až 20 kategorií PokéStop Showcase,
           ["Pátek", "Friendship Friday", "2 Special Trades, vyšší šance na Lucky Trade, trade až o 10 % levněji, 2 Candy XL (lvl 31+). Jen osobní trade."],
           ["Neděle", "Scenic Sunday", "Víc Pokémonů i na Routes, kratší vzdálenost na Buddy Candy, Mateo až 3× denně."]]
 
-json.dump({"updated": "2026-12-06", "events": E, "codes": CODES, "weekly": WEEKLY,
+json.dump({"updated": "2026-12-08", "events": E, "codes": CODES, "weekly": WEEKLY,
            "redeem": "https://store.pokemongo.com/offer-redemption"},
           open("../docs/data/events.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(E), "events")
