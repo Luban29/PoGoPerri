@@ -1,6 +1,7 @@
 # Aktuální raid bossové, Max Battle bossové a seznam Dynamax/Gigantamax Pokémonů -> docs/data/bosses.json
 # Zdroje: Pokémon GO Hub (Current Raid Bosses, 15. 11. 2026), Leek Duck (Twilight Wishes, Deoxys, Mega Metagross,
 # Dynamax Trails), GO Hub DB a godex.site/maxdex (seznam Dynamax a Gigantamax Pokémonů).
+# 13. 12. 2026: Regidrago v 5★ rotaci Champions Celebration (ScrapedDuck), smazané skončené položky.
 # 6. 12. 2026: Shadow 1★/3★ podle ScrapedDuck, Clone Special Raid Day a Winter Holiday podle pokemongo.com.
 # 27. 11. 2026: prosincové raidy a Max Mondays podle ScrapedDuck (Leek Duck), stránky Leek Duck nebyly dostupné.
 # Zacian (Crowned Sword), Zamazenta (Crowned Shield) a Eternatus mají v Max Battles pevný Max útok (viz FIXED v index.html).
@@ -12,10 +13,7 @@ RAIDS = [
   # tier, id, from, to, label (optional)
   ('s1', 'dratini', *SEASON, 'Shadow Dratini'), ('s1', 'cacnea', *SEASON, 'Shadow Cacnea'), ('s1', 'inkay', *SEASON, 'Shadow Inkay'),
   ('s3', 'onix', *SEASON, 'Shadow Onix'), ('s3', 'lapras', *SEASON, 'Shadow Lapras'), ('s3', 'stantler', *SEASON, 'Shadow Stantler'),
-  ('3', 'pyukumuku', '2026-12-01T10:00', '2026-12-07T20:00'),
   # prosinec 2026 (Tropical Paradise 1.–7. 12., Champions Celebration 8.–14. 12.)
-  ('1', 'diglett_alolan', '2026-12-01T10:00', '2026-12-07T20:00'), ('1', 'frillish', '2026-12-01T10:00', '2026-12-07T20:00'), ('1', 'sandygast', '2026-12-01T10:00', '2026-12-07T20:00'),
-  ('5', 'regidrago', '2026-12-02T06:00', '2026-12-08T22:00'), ('mega', 'slowbro_mega', '2026-12-02T06:00', '2026-12-08T22:00'),
   ('s5', 'dialga', '2026-12-02T06:00', '2027-01-05T22:00', 'Shadow Dialga'),
   ('1', 'bagon', '2026-12-08T10:00', '2026-12-14T20:00'), ('1', 'litten', '2026-12-08T10:00', '2026-12-14T20:00'), ('1', 'frigibax', '2026-12-08T10:00', '2026-12-14T20:00'),
   ('3', 'raichu', '2026-12-08T10:00', '2026-12-14T20:00'), ('3', 'garchomp', '2026-12-08T10:00', '2026-12-14T20:00'), ('3', 'rillaboom', '2026-12-08T10:00', '2026-12-14T20:00'),
@@ -26,6 +24,7 @@ RAIDS = [
   ('5', 'terrakion', '2026-12-09T06:00', '2026-12-15T22:00'),
   ('5', 'virizion', '2026-12-09T06:00', '2026-12-15T22:00'),
   ('5', 'regieleki', '2026-12-09T06:00', '2026-12-15T22:00'),
+  ('5', 'regidrago', '2026-12-09T06:00', '2026-12-15T22:00'),
   ('mega', 'gengar_mega', '2026-12-09T06:00', '2026-12-15T22:00'),
   ('5', 'ho_oh', '2026-12-16T06:00', '2026-12-22T22:00'), ('mega', 'skarmory_mega', '2026-12-16T06:00', '2026-12-22T22:00'),
   # Clone Special Raid Day 19. 12. (klony mají stejné staty jako běžní Pokémoni)
@@ -46,7 +45,6 @@ RAIDS = [
 ]
 MAX = [
   # tier label, id, from, to, name, note
-  ('3★ · Max Monday', 'cryogonal', '2026-11-30T06:00', '2026-12-06T21:00', 'Dynamax Cryogonal', 'Týdenní Max Battles 30. 11. – 6. 12.'),
   ('3★ · Max Monday', 'deino', '2026-12-07T06:00', '2026-12-13T21:00', 'Dynamax Deino', 'Týdenní Max Battles 7.–13. 12.'),
   ('2★ · Max Monday', 'eevee', '2026-12-14T06:00', '2026-12-20T21:00', 'Dynamax Eevee', 'Týdenní Max Battles 14.–20. 12.'),
   ('Max Monday', 'sandshrew_alolan', '2026-12-21T06:00', '2026-12-27T21:00', 'Dynamax Alolan Sandshrew', 'Debut Dynamax Alolan Sandshrewa, týdenní Max Battles 21.–27. 12. Tier zatím nemáme ověřený, countery počítáme jako pro 3★.'),
