@@ -1,6 +1,8 @@
 # Události pro záložku "Události" -> docs/data/events.json
 # Časy jsou místní (jak je udává hra), u GO Battle League a Global Challenge přepočtené z PT/PST na SEČ.
-# Zdroje: Leek Duck, pokemongo.com, Pokémon GO Hub, Dittobase (stav k 13. 12. 2026).
+# Zdroje: Leek Duck, pokemongo.com, Pokémon GO Hub, Dittobase (stav k 20. 12. 2026).
+# 20. 12.: smazané eventy skončené do 13. 12., leden 2027 (Treecko CD Classic, Winter Marathon, Froslass Super Mega Raid Day, Charcadet CD,
+# Gone Fishing, raidy a Spotlight Hours) podle pokemongo.com, Pokémon GO Hubu a ScrapedDuck; Earn XP Every Day a Holiday Gift podle Leek Duck.
 # 13. 12.: smazané eventy skončené do 6. 12., Holiday Cup (typy podle Leek Duck), Minior Geminids (Red Core, 1 000 Stardust podle Leek Duck a GO Hubu).
 # 6. 12.: Clone Special Raid Day, Winter Holiday a Chingling Hatch Day podle pokemongo.com, Pokémon GO Hub a Dittobase
 # (stránky Leek Duck nebyly dostupné, časy a bossové ověřené přes ScrapedDuck).
@@ -34,13 +36,13 @@ ev(id="crocs", cat="partner", title="Crocs × Pokémon", start="2026-11-16T00:00
        ["POKEMONGOxCROCSxMELODY", "Jigglypuff Classic Platform Clog (oficiálně ke koupi Crocs)", "do 31. 12. 2027"]])],
    src="https://pokemongo.com/news/pokemon-crocs-2026")
 
-ev(id="max-mondays", bosses=[["max","3","deino","Dynamax Deino"],["max","2","eevee","Dynamax Eevee"],["max","3","sandshrew_alolan","Dynamax Alolan Sandshrew",None,"Tier Alolan Sandshrewa zatím nemáme ověřený, countery jsou počítané jako na 3★."],["max","1","magikarp","Dynamax Magikarp"]], cat="max", title="Max Mondays", start="2026-11-23T06:00", end="2026-12-28T21:00",
+ev(id="max-mondays", bosses=[["max","1","sandshrew_alolan","Dynamax Alolan Sandshrew"],["max","1","magikarp","Dynamax Magikarp"],["max","1","roggenrola","Dynamax Roggenrola"],["max","3","slowpoke","Dynamax Slowpoke",None,"Tier Slowpoka zatím nemáme ověřený, countery jsou počítané jako na 3★."],["max","3","mareanie","Dynamax Mareanie",None,"Tier Mareanie zatím nemáme ověřený, countery jsou počítané jako na 3★."],["max","1","trapinch","Dynamax Trapinch"]], cat="max", title="Max Mondays", start="2026-11-23T06:00", end="2027-01-25T21:00",
    summary="Každé pondělí 6–21: víc Power Spotů a 1 Rare Candy XL za každou osobní Max Battle.",
-   sections=[dict(h="Termíny", list=["Po 23. 11., 30. 11., 7. 12., 14. 12., 21. 12. a 28. 12., vždy 6:00–21:00"]),
-     dict(h="Max Battles během týdne", list=["7.–13. 12.: Dynamax Deino", "14.–20. 12.: Dynamax Eevee", "21.–27. 12.: Dynamax Alolan Sandshrew (debut)",
-       "28. 12. – 3. 1.: Dynamax Magikarp"]),
+   sections=[dict(h="Termíny", list=["Každé pondělí 6:00–21:00: 21. 12., 28. 12., 4. 1., 11. 1., 18. 1. a 25. 1."]),
+     dict(h="Max Battles během týdne", list=["21.–27. 12.: Dynamax Alolan Sandshrew (debut, 1★)", "28. 12. – 3. 1.: Dynamax Magikarp",
+       "4.–10. 1.: Dynamax Roggenrola", "11.–17. 1.: Dynamax Slowpoke (debut)", "18.–24. 1.: Dynamax Mareanie (debut)", "25.–31. 1.: Dynamax Trapinch"]),
      dict(h="Countery", link=["max-battles", "Otevřít countery v záložce Max Battles"])],
-   src="https://pokemongohub.net/post/event/pokemon-go-november-2026-events/")
+   src="https://pokemongohub.net/post/event/pokemon-go-january-2027-events/")
 
 # ---------------- BRZY ----------------
 # ---------------- PROSINEC (oznámeno 24.–25. 11.) ----------------
@@ -51,29 +53,13 @@ ev(id="daydream-destinations", cat="event", title="Nová sezóna: Daydream Desti
        "Rank 25: vyšší limity pro Photo Discy z PokéStopů a Gymů a pro dárky.", "Rank 50: 2× delší Daily Adventure Incense.",
        "Rank 75: víc XP a Stardust za líhnutí vajíček."]),
      dict(h="Debuty", list=["Pyukumuku (Tropical Paradise, 1.–7. 12.)", "Dvě nové formy Minior (Minior Showers: Geminids, 11.–16. 12.)",
-       "Mega Froslass a Mega Drampa na vlastních Raid Days (data zatím neoznámena)",
+       "Mega Froslass na Super Mega Raid Day 9. 1., Mega Drampa (datum zatím neoznámeno)",
        "Dynamax Alolan Sandshrew, Dynamax Slowpoke a Dynamax Corphish v Max Battles", "Gigantamax Inteleon (5. 12.), Gigantamax Toxtricity (datum zatím neoznámeno)"]),
      dict(h="Vajíčka", list=["2 km: Vulpix, Swablu, Yamper. Další vzdálenosti zatím nemáme ověřené."]),
      dict(h="Termíny", list=["Community Day: 12.–13. 12., 2. 1. (Classic), 16. 1., 6. 2.", "GO Tour: Alola – Global: 27.–28. 2. 2027",
        "GO Battle League: nová sezóna od 1. 12. 22:00 (SEČ), Mega ligy a cupy Holiday, Fighting, Jungle, Love a GO EUIC Cup."]),
      dict(h="Research Breakthrough", list=["Nová sada odměn za 7 razítek z Field Research. Pokémoni zatím nejsou oznámení."]),
    ], src="https://www.dexerto.com/pokemon/pokemon-go-daydream-destinations-season-guide-dates-events-raids-more-3431574/")
-
-ev(id="tropical-paradise", cat="event", title="Tropical Paradise", start="2026-12-01T10:00", end="2026-12-07T20:00", featured=1,
-   summary="Debut Pyukumuku ve 3★ raidech a Mega Slowbro poprvé na Super Max s novým Chilling Water+.",
-   sections=[
-     dict(h="Debut a nové útoky", list=["Pyukumuku: 3★ raidy a GO Pass. Umí nový rychlý útok Soak (síla 6 v raidech i PvP).",
-       "Mega Slowbro může poprvé na Super Max úroveň: nejdřív Mega level 3, pak Slowbro Mega Energy.",
-       "Chilling Water+ (nový nabitý útok Mega Slowbra): raidy 160, PvP 45 a jistě sníží útok soupeře. Síla roste s Mega úrovní."]),
-     dict(h="Ve volné přírodě", mons=[["Slowpoke", 0], ["Shellder", 0], ["Wingull", 0], ["Slakoth", 0], ["Snorlax", 0]], note="Snorlax je vzácný."),
-     dict(h="Navíc od pá 4. 12. 10:00", mons=[["Hoppip", 0], ["Lotad", 0], ["Shroomish", 0], ["Exeggutor (Alolan)", 0]], note="Alolan Exeggutor je vzácný."),
-     dict(h="Raidy", groups=[["1★", [["Diglett (Alolan)", 0], ["Frillish", 0], ["Sandygast", 0]]], ["3★", [["Pyukumuku", 0]]]]),
-     dict(h="Field Research úkoly", tasks=[["Chyť 10 Grass Pokémonů", "Tangela, Shroomish nebo Bounsweet"],
-       ["Chyť 10 Water Pokémonů", "Psyduck, Tentacool nebo Shellder"], ["Chyť 20 Grass nebo Water Pokémonů", "Slowbro, Ludicolo nebo Breloom"],
-       ["Vyhraj raid", "Shellder, Cloyster, Staryu nebo Starmie"]], note="U některých úkolů je odměnou Slowbro Mega Energy."),
-     dict(h="GO Pass", list=["Rank 10: 2× XP z raidů.", "Rank 20: 5× Mega Energy za chození s Slowpokem, Slowbrem nebo Slowkingem jako buddy (po Mega evoluci Slowbra).",
-       "Deluxe 4,99 USD (s +6 ranky 6,99 USD). Odměny vyzvedni do st 9. 12. 20:00."]),
-   ], src="https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/")
 
 ev(id="go-pass-dec", cat="event", title="GO Pass: December", start="2026-12-01T10:00", end="2027-01-05T10:00",
    summary="Měsíční GO Pass na prosinec s encounterem Kyurema, Deluxe s Timed Incubatorem.",
@@ -91,24 +77,9 @@ ev(id="go-pass-dec", cat="event", title="GO Pass: December", start="2026-12-01T1
        "Ve Web Storu dárek k nákupu (Ultra Bally, Max Revive, Max Potion, Premium Battle Pass)."])],
    src="https://pokemongo.com/news/go-pass-december-2026")
 
-ev(id="regidrago-dec", bosses=[["raid","5","regidrago"]], cat="raid", title="5★ raidy: Regidrago", start="2026-12-02T06:00", end="2026-12-08T22:00",
-   summary="Regidrago v 5★ raidech, Raid Hour st 2. 12. 18–19.",
-   sections=[dict(h="Boss", mons=[["Regidrago", 0]]), dict(h="Raid Hour", list=["Středa 2. 12. 18:00–19:00"])],
-   src="https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/")
-
-ev(id="mega-slowbro", bosses=[["raid","mega","slowbro_mega"]], cat="raid", title="Mega Slowbro v Mega raidech", start="2026-12-02T06:00", end="2026-12-08T22:00",
-   summary="Mega Slowbro, od Tropical Paradise může na Super Max s Chilling Water+.", sections=[dict(h="Boss", mons=[["Mega Slowbro", 0]])],
-   src="https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/")
-
 ev(id="shadow-dialga", bosses=[["raid","s5","dialga","Shadow Dialga"]], cat="raid", title="Shadow Dialga ve Shadow raidech", start="2026-12-02T06:00", end="2027-01-05T22:00",
    summary="Shadow Dialga ve Shadow raidech přes celý prosinec.", sections=[dict(h="Boss", mons=[["Shadow Dialga", 0]], note="Shadow raid: zuřícího bosse zklidníš Purified Gems.")],
    src="https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/")
-
-ev(id="gbl-dd-1", cat="gbl", title="GBL: Great, Ultra a Master League: Mega Edition", start="2026-12-01T22:00", end="2026-12-08T22:00",
-   summary="Start GBL sezóny Daydream Destinations, reset ranku.",
-   sections=[dict(h="Ligy", list=["Great League: Mega Edition", "Ultra League: Mega Edition", "Master League: Mega Edition"]),
-             dict(h="Pozor", list=["Nová sezóna začíná út 1. 12. 22:00 (SEČ), rank se resetuje. Odměny za Twilight Trails si vyzvedni předtím."])],
-   src="https://pokemongohub.net/post/guide/gbl-daydream-destinations-update/")
 
 ev(id="gbl-dd-2", cat="gbl", title="GBL: Great League: Mega Edition a Mountain Cup", start="2026-12-08T22:00", end="2026-12-15T22:00",
    summary="Great League: Mega Edition a Mountain Cup: Great League Edition.",
@@ -137,10 +108,6 @@ ev(id="mega-gengar", bosses=[["raid","mega","gengar_mega"]], cat="raid", title="
    summary="Mega Gengar v Mega raidech.", sections=[dict(h="Boss", mons=[["Mega Gengar", 0]])],
    src="https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/")
 
-ev(id="spotlight-starly", cat="spotlight", title="Spotlight Hour: Starly", start="2026-12-10T18:00", end="2026-12-10T19:00",
-   summary="Starly ve velkém, bonus 2× Catch Stardust.", sections=[dict(h="Pokémon", mons=[["Starly", 0]], note="Bonus: 2× Catch Stardust.")],
-   src="https://leekduck.com/events/pokemonspotlighthour2026-12-10/")
-
 ev(id="minior-geminids", cat="event", title="Minior Showers: Geminids", start="2026-12-11T17:00", end="2026-12-16T23:59",
    summary="Meteorický roj s Miniorem, u nás debutuje Minior s červeným jádrem (Red Core) a za chycení je 1 000 Stardust.",
    sections=[dict(h="Bonusy", list=["Každý den 17:00–21:00 padají na obloze hvězdy a Minior se objevuje častěji.",
@@ -150,28 +117,6 @@ ev(id="minior-geminids", cat="event", title="Minior Showers: Geminids", start="2
      dict(h="Pokémon", mons=[["Minior", 0]], note="Rock/Flying. Meteor Form má vyšší obranu, pod 50 % HP se v GBL, proti Team GO Rocket a leaderům změní na Core Form s vyšším útokem."),
      dict(h="Research", list=["Eventový research oznámený není."])],
    src="https://leekduck.com/events/minior-showers-geminids-2026/")
-
-ev(id="december-cd", cat="cd", title="Prosincový Community Day", start="2026-12-12T14:00", end="2026-12-13T17:00", featured=1,
-   summary="Dva dny s Pokémony ze všech letošních Community Days, 14–17 v sobotu i v neděli, a všechny jejich exkluzivní útoky.",
-   sections=[
-     dict(h="Sobota 12. 12. · 14–17", mons=[["Vulpix", 0], ["Vulpix (Alolan)", 0], ["Grookey", 0], ["Scorbunny", 0], ["Lechonk", 0], ["Tinkatink", 0], ["Piplup", 0]],
-          note="Piplup se může objevit taky. Featured Pokémoni se ukazují už od 9 do 21."),
-     dict(h="Neděle 13. 12. · 14–17", mons=[["Zorua", 0], ["Pawniard", 0], ["Sobble", 0], ["Nickit", 0], ["Frigibax", 0], ["Gible", 0], ["Deino", 0]],
-          note="Gible a Deino se můžou objevit taky. Featured Pokémoni se ukazují už od 9 do 21."),
-     dict(h="Exkluzivní útoky (evoluce so 9:00 – ne 21:00)", list=["Ninetales: Energy Ball · Alolan Ninetales: Chilling Water",
-       "Rillaboom: Frenzy Plant · Cinderace: Blast Burn · Inteleon: Hydro Cannon · Empoleon: Hydro Cannon",
-       "Oinkologne: Mud Slap (rychlý) · Tinkaton: Gigaton Hammer · Zoroark: Sucker Punch (rychlý)",
-       "Kingambit: Kowtow Cleave · Thievul: Icy Wind · Baxcalibur: Glaive Rush · Garchomp: Earth Power · Hydreigon: Brutal Swing",
-       "Bisharp se do ne 21:00 vyvine v Kingambita po poražení jednoho Dark nebo Steel raid bosse s Bisharpem jako buddy."]),
-     dict(h="Bonusy 14–17", list=["2× XP a 2× Stardust za chycení", "2× Catch Candy",
-       "2× šance na Candy XL za chycení (od levelu 31)", "1/2 vzdálenost u vajíček vložených během eventu"]),
-     dict(h="Bonusy so 9:00 – ne 21:00", list=["Incense na 3 hodiny (kromě Daily Adventure)", "Lure Module na 1 hodinu", "Až 2 Special Trades za den",
-       "Trade o 50 % levněji"]),
-     dict(h="Research", list=["Field Research: encountery s Pokémony z minulých Community Days, šance na Special Background. Úkoly zatím neoznámeny.",
-       "Special Research (4,99 USD): encountery s Pokémony z Community Days a Community Day Classic se Special Background, Elite Charged TM, Elite Fast TM, Rocket Radar. Jde darovat kamarádům od Great Friends.",
-       "Ve Web Storu Ultra Community Day Box (4,99 USD) se Special Research a Premium Battle Passem.",
-       "Check-in u Community Ambassadora: Timed Research s encountery Pokémonů z letošních Community Days."]),
-   ], src="https://pokemongo.com/news/community-day-december-2026")
 
 ev(id="ho-oh-dec", bosses=[["raid","5","ho_oh"]], cat="raid", title="5★ raidy: Ho-Oh", start="2026-12-16T06:00", end="2026-12-22T22:00",
    summary="Ho-Oh v 5★ raidech, Raid Hour st 16. 12. 18–19.",
@@ -240,6 +185,7 @@ ev(id="winter-holiday", cat="event", title="Winter Holiday 2026", start="2026-12
        "Pá 25. 12. 10:00 přibudou další úkoly, od so 26. 12. 0:00 není denní limit GO Points.",
        "Body sbírej do po 28. 12. 20:00, odměny vyzvedni do st 30. 12. 20:00."]),
      dict(h="Avatar shop", list=["Tangrowth Sweater a Stunfisk Cardigan, zůstanou v shopu i po eventu."]),
+     dict(h="Vánoční dárek", list=["Kdo se přihlásí v pá 25. 12., dostane Timed Research zdarma (Delibird, Sudowoodo, Lucky Egg). Viz Holiday Gift Timed Research."]),
      dict(h="Ve stejném týdnu", list=["Lugia v 5★ raidech, Mega Glalie v Mega raidech, Spotlight Hour s Delibirdem (24. 12.) a Chingling Hatch Day (26. 12.)."])],
    src="https://pokemongo.com/news/winter-holiday-2026")
 
@@ -315,11 +261,180 @@ ev(id="spotlight-plusle-minun", cat="spotlight", title="Spotlight Hour: Plusle a
    summary="Plusle a Minun ve velkém, bonus 2× Catch Candy.", sections=[dict(h="Pokémoni", mons=[["Plusle", 0], ["Minun", 0]], note="Bonus: 2× Catch Candy.")],
    src="https://leekduck.com/events/pokemonspotlighthour2026-12-31/")
 
+# ---------------- KONEC PROSINCE A LEDEN 2027 (doplněno 20. 12.) ----------------
+ev(id="earn-xp-every-day", cat="event", title="Earn XP Every Day", start="2026-12-15T10:00", end="2027-01-03T10:00",
+   summary="Denní Timed Research zdarma: každý den až 27 000 XP jen za chytání.",
+   sections=[dict(h="Úkoly každý den", tasks=[["Chyť 5 Pokémonů", "3 000 XP"], ["Chyť 10 Pokémonů", "6 000 XP"], ["Chyť 15 Pokémonů", "9 000 XP"]],
+       note="Za dokončení dalších 9 000 XP, celkem 27 000 XP denně."),
+     dict(h="Jak to funguje", list=["Research najdeš v záložce Events (Today View).",
+       "Úkoly splň a odměny vyzvedni vždy do 10:00 dalšího dne, pak přijde nová várka.",
+       "Běží od út 15. 12. 10:00 do ne 3. 1. 2027 10:00, za 20 dní tedy až 540 000 XP."])],
+   src="https://leekduck.com/events/earn-xp-every-day/")
+
+ev(id="holiday-gift-timed-research", cat="event", title="Vánoční dárek: Holiday Gift Timed Research", start="2026-12-25T00:00", end="2026-12-28T20:00",
+   summary="Přihlas se v pátek 25. 12. a dostaneš Timed Research zdarma s Delibirdem, Sudowoodem v zimním oblečku a Lucky Eggem.",
+   sections=[dict(h="Jak ho získat", list=["Stačí se přihlásit do hry v pá 25. 12. (od 0:00 místního času).",
+       "Úkoly splň a odměny vyzvedni do po 28. 12. 20:00."]),
+     dict(h="Odměny", mons=[["Delibird (sváteční stuha)", 0], ["Sudowoodo (zimní oblečení)", 0], ["Rolycoly", 0]],
+          note="Dále Lucky Egg, Rare Candy a Premium Battle Pass. Konkrétní úkoly zatím neoznámeno.")],
+   src="https://leekduck.com/events/holiday-gift-timed-research/")
+
+ev(id="cd-classic-treecko", cat="cd", title="Community Day Classic: Treecko", start="2027-01-02T14:00", end="2027-01-02T17:00", featured=1,
+   summary="Treecko ve velkém 14–17, 3× Catch XP a Sceptile s Frenzy Plant.",
+   sections=[dict(h="Pokémon", mons=[["Treecko", 0]], note="Někteří Treecko mají Special Background."),
+     dict(h="Exkluzivní útok", list=["Vyviň Grovyla do so 2. 1. 21:00 a dostaneš Sceptila s Frenzy Plant (Grass, nabitý): raidy i PvP síla 100."]),
+     dict(h="Bonusy", list=["3× XP za chycení", "Incense na 3 hodiny (kromě Daily Adventure)",
+       "Lure Module na 1 hodinu, 14–21 k němu velmi často přiláká Treecka", "Při focení během eventu čeká překvapení"]),
+     dict(h="Research", list=["Field Research s Treeckem: Stardust, Great Bally a další encountery s Treeckem, u některých se Special Background.",
+       "Special Research (1,99 USD): 3 encountery s Treeckem se Special Background, další Treecko, Premium Battle Pass a Rare Candy XL. Jde darovat kamarádům od Great Friends.",
+       "Check-in u Community Ambassadora: Timed Research s dalšími Treecky."])],
+   src="https://pokemongo.com/en/news/communitydayclassic-treecko-jan-2027")
+
+ev(id="go-pass-jan", cat="event", title="GO Pass: January", start="2027-01-05T10:00", end="2027-02-02T10:00",
+   summary="Měsíční GO Pass na leden: zdarma encounter s Reshiramem, Deluxe končí Lucky Trinketem.",
+   sections=[dict(h="Termíny", list=["Dostaneš ho automaticky v út 5. 1. 10:00, body sbírej do út 2. 2. 10:00.",
+       "So 30. 1. 0:00 – ne 31. 1. 23:59: bez denního limitu GO Points.", "Nevyzvednuté odměny propadnou čt 4. 2. 10:00."]),
+     dict(h="Odměny", list=["Zdarma: encounter s Reshiramem, Rare Candy XL, Premium Battle Pass, Lucky Egg a další.",
+       "Deluxe navíc: další encountery a jako poslední odměna Lucky Trinket.",
+       "Lucky Trinket udělá z jednoho kamaráda (aspoň Great Friends) Lucky Friend, další trade s ním je zaručeně Lucky. Platí do ne 7. 2. 23:59."]),
+     dict(h="Bonusy za milníky", list=["Rank 1: víc XP za zvýšení Friendship levelu, 2× Friendship bonus k damage v raidech.",
+       "Rank 25: až 40 dárků denně, až 125 z Photo Disců, +10 míst na dárky (s Deluxe 50 / 150 / +20).",
+       "Rank 50: 2× delší Daily Adventure Incense.", "Rank 75: víc XP a Stardust za líhnutí vajíček."]),
+     dict(h="Cena", list=["Deluxe 7,99 USD, Deluxe + 10 ranků 9,99 USD. Upgradovat můžeš kdykoli."])],
+   src="https://pokemongo.com/news/go-pass-january-2027")
+
+ev(id="winter-marathon", cat="event", title="Winter Marathon: Warming Up", start="2027-01-05T10:00", end="2027-01-11T20:00", featured=1,
+   summary="Fighting event na rozchození: Timed Research zdarma s 20 Rare Candy a 10 Rare Candy XL, Clobbopus v 5 km vajíčkách a 1/2 vzdálenost líhnutí.",
+   sections=[
+     dict(h="Bonusy (GO Pass: Winter Marathon)", list=["Rank 10: 2× XP za točení PokéStopů (s Deluxe 3×).",
+       "Rank 20: 1/2 vzdálenost u vajíček vložených do inkubátoru (s Deluxe 1/4).", "Během eventu přibudou další úkoly do GO Passu."]),
+     dict(h="Ve volné přírodě", mons=[["Mankey", 0], ["Machop", 0], ["Makuhita", 0], ["Scraggy", 0]], note="A další Pokémoni podle tématu eventu."),
+     dict(h="5 km vajíčka", mons=[["Farfetch'd (Galarian)", 0], ["Tyrogue", 0], ["Riolu", 0], ["Clobbopus", 0]]),
+     dict(h="Field Research", list=["Encountery s Mankeyem, Machopem, Scraggym, Crabrawlerem, Clobbopusem a Flamigem.",
+       "Pá 8. 1. 10:00 – po 11. 1. 20:00 navíc Medicham Mega Energy, Lopunny Mega Energy nebo Clobbopus.",
+       "Konkrétní úkoly zatím neoznámeno."]),
+     dict(h="Timed Research zdarma", list=["Chození (podle Pokémon GO Hubu až 42 km).",
+       "Odměny: 12 600 XP, 12 600 Stardust, 20 Rare Candy, 10 Rare Candy XL a encounter s Pikachu v maratonském kšiltu.",
+       "Dokonči a vyzvedni do po 11. 1. 20:00."]),
+     dict(h="GO Pass", list=["Zdarma automaticky 5. 1.: encountery, Golden Razz, Rare Candy, Ultra Bally.",
+       "Deluxe 4,99 USD (s +6 ranky 6,99 USD): víc encounterů, Incubatory, Super Incubatory, Rare Candy XL.",
+       "So 9. 1. 10:00 – po 11. 1. 20:00 bez denního limitu GO Points. Odměny vyzvedni do st 13. 1. 20:00."]),
+     dict(h="Raidy", list=["Eventové raidy zatím neoznámeno."])],
+   src="https://pokemongo.com/news/winter-marathon-warming-up-2027")
+
+ev(id="shadow-palkia", bosses=[["raid","s5","palkia","Shadow Palkia"]], cat="raid", title="Shadow Palkia ve Shadow raidech", start="2027-01-06T06:00", end="2027-02-02T22:00",
+   summary="Po Shadow Dialze přichází Shadow Palkia, ve Shadow raidech celý leden.",
+   sections=[dict(h="Boss", mons=[["Shadow Palkia", 0]], note="Water/Dragon, slabá jen na Dragon a Fairy. Shadow raid: zuřícího bosse zklidníš Purified Gems."),
+     dict(h="Countery", link=["raidy", "Otevřít countery v záložce Raidy"])],
+   src="https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/")
+
+ev(id="mega-latios", bosses=[["raid","mega","latios_mega"]], cat="raid", title="Mega Latios v Mega raidech", start="2027-01-06T06:00", end="2027-01-12T22:00",
+   summary="Mega Latios v Mega raidech, Raid Hour st 6. 1. 18–19.",
+   sections=[dict(h="Boss", mons=[["Mega Latios", 0]], note="Dragon/Psychic, slabý na Bug, Ghost, Ice, Dragon, Dark a Fairy."),
+     dict(h="Raid Hour", list=["Středa 6. 1. 18:00–19:00"]), dict(h="Countery", link=["raidy", "Otevřít countery v záložce Raidy"])],
+   src="https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/")
+
+ev(id="spotlight-machop", cat="spotlight", title="Spotlight Hour: Machop", start="2027-01-07T18:00", end="2027-01-07T19:00",
+   summary="Machop ve velkém, bonus 2× Transfer Candy.", sections=[dict(h="Pokémon", mons=[["Machop", 0]], note="Bonus: 2× Transfer Candy.")],
+   src="https://leekduck.com/events/pokemonspotlighthour2027-01-07/")
+
+ev(id="froslass-smrd", bosses=[["raid","mega","froslass","Mega Froslass",["ice","ghost"],"Mega Froslass zatím není v herních datech, countery jsou spočítané na typy Ice/Ghost a statistiky běžné Froslass."]],
+   cat="raid", title="Froslass Super Mega Raid Day", start="2027-01-09T14:00", end="2027-01-09T17:00", featured=1,
+   summary="Debut Mega Froslass v Super Mega raidech a jejího Weather Ball+, až 6 raid passů zdarma.",
+   sections=[
+     dict(h="Boss (so 9. 1. · 14–17)", mons=[["Mega Froslass", 0]], note="Ice/Ghost, slabá na Fire, Rock, Ghost, Dark a Steel."),
+     dict(h="Nový útok", list=["Weather Ball+ (Ice, nabitý), jen u Mega Froslass: raidy 125, PvP 50. Síla roste s Mega úrovní.",
+       "Na Super Max úroveň se Froslass dostane až po dosažení Max Mega levelu.", "Froslass chycená v Super Mega raidech začíná na Mega levelu 1."]),
+     dict(h="Global Challenge", list=["Pá 8. 1. 17:00 PST – so 9. 1. 20:00 PST (u nás so 9. 1. 2:00 – ne 10. 1. 5:00 SEČ).",
+       "Podle splněných úrovní od 11. 1. 21:00 do 24. 1. 21:00 (SEČ) vyšší základní síla Weather Ball+ (mimo GBL, od Mega levelu 1) a vyšší CP Super Max Mega Froslass."]),
+     dict(h="Bonusy zdarma", list=["Až 6 raid passů zdarma z Photo Disců u Gymů.", "Remote Raid limit 20: so 9. 1. 1:00 – ne 10. 1. 5:00 (SEČ)."]),
+     dict(h="Ticket (4,99 USD)", list=["Až 14 raid passů z Gymů", "Vyšší šance na Rare Candy XL z raidů", "+5 000 XP a 5 000 Stardust za Super Mega raidy",
+       "Platí 14–17, v herním shopu do 17:00, jde darovat kamarádům od Great Friends. Ve Web Storu Ultra Ticket Box s Premium Battle Passem navíc."]),
+     dict(h="Timed Research", list=["Odměna: Premium Battle Pass a encounter s Houndoomem. Konkrétní úkoly zatím neoznámeno."])],
+   src="https://pokemongo.com/news/froslass-super-mega-raid-day-2027")
+
+ev(id="mega-latias", bosses=[["raid","mega","latias_mega"]], cat="raid", title="Mega Latias v Mega raidech", start="2027-01-13T06:00", end="2027-01-19T22:00",
+   summary="Mega Latias v Mega raidech, Raid Hour st 13. 1. 18–19.",
+   sections=[dict(h="Boss", mons=[["Mega Latias", 0]], note="Dragon/Psychic, slabá na Bug, Ghost, Ice, Dragon, Dark a Fairy."),
+     dict(h="Raid Hour", list=["Středa 13. 1. 18:00–19:00"]), dict(h="Countery", link=["raidy", "Otevřít countery v záložce Raidy"])],
+   src="https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/")
+
+ev(id="spotlight-shroomish", cat="spotlight", title="Spotlight Hour: Shroomish", start="2027-01-14T18:00", end="2027-01-14T19:00",
+   summary="Shroomish ve velkém, bonus 2× Catch Stardust.", sections=[dict(h="Pokémon", mons=[["Shroomish", 0]], note="Bonus: 2× Catch Stardust.")],
+   src="https://leekduck.com/events/pokemonspotlighthour2027-01-14/")
+
+ev(id="cd-charcadet", cat="cd", title="Community Day: Charcadet", start="2027-01-16T14:00", end="2027-01-16T17:00", featured=1,
+   summary="Charcadet ve velkém 14–17, 3× Stardust a jednodušší evoluce na Armarouge s Armor Cannon nebo Ceruledge s Bitter Blade.",
+   sections=[dict(h="Pokémon", mons=[["Charcadet", 0]]),
+     dict(h="Evoluce a exkluzivní útoky (do 21:00)", list=["Armarouge: poraz 3 Psychic Pokémony s Charcadetem jako buddy. Útok Armor Cannon (Fire): raidy 160, PvP 90 a sníží útočníkovi obranu o 2 stupně.",
+       "Ceruledge: poraz 3 Ghost Pokémony s Charcadetem jako buddy. Útok Bitter Blade (Fire): raidy 75, PvP 60 a zvýší útočníkovi obranu o 1 stupeň.",
+       "Útoky dostaneš, když Charcadeta vyvineš během eventu nebo do 4 hodin po něm. Ve 21:00 se požadavky na evoluci vrátí na normál."]),
+     dict(h="Bonusy", list=["3× Stardust za chycení", "2× Catch Candy", "2× šance na Candy XL za chycení (od levelu 31)",
+       "Incense na 3 hodiny (kromě Daily Adventure)", "14–21: Lure Module na 1 hodinu (přiláká Charcadeta), až 2 Special Trades, trade o 50 % levněji",
+       "Při focení během eventu čeká překvapení"]),
+     dict(h="Research", list=["Field Research: Stardust, Ultra Bally a encountery s Charcadetem.",
+       "Special Research (1,99 USD): další Charcadeti, Premium Battle Pass a Rare Candy XL. Jde darovat kamarádům od Great Friends.",
+       "Check-in u Community Ambassadora: Timed Research s dalšími Charcadety."])],
+   src="https://pokemongo.com/news/communityday-january-2027-charcadet")
+
+ev(id="gigantamax-inteleon-max-battle-day-makeup", bosses=[["max","gmax","inteleon","Gigantamax Inteleon"]], cat="max",
+   title="Gigantamax Inteleon: náhradní Max Battle Day (Asie a Oceánie)", start="2027-01-17T14:00", end="2027-01-17T17:00",
+   summary="Náhradní Max Battle Day jen pro pásma GMT+8 až GMT+14 po technických potížích. V Evropě neprobíhá.",
+   sections=[dict(h="Pro koho", list=["Jen hráči v časových pásmech GMT+8 až GMT+14 (např. Asie, Austrálie, Nový Zéland), ne 17. 1. 14–17 tamního času.",
+       "Kdo měl ticket na původní event, dostane ho znovu automaticky. Nové tickety se neprodávají."]),
+     dict(h="Bonusy", list=["Limit Max Particles 1 600, na všech Power Spotech Gigantamax Inteleon, víc Power Spotů a častější obnova.",
+       "8× Max Particles z Power Spotů, až 3 Special Trades.", "0:00–17:00 2× Max Particles za chození a 1/4 vzdálenost."]),
+     dict(h="Countery", link=["max-battles", "Otevřít countery v záložce Max Battles"])],
+   src="https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/")
+
+ev(id="gone-fishing-2027", cat="event", title="Gone Fishing", start="2027-01-19T10:00", end="2027-01-25T20:00",
+   summary="Rybářský event s debutem Wishiwashi v 1★ raidech, Rain Lure trvá dvakrát déle.",
+   sections=[dict(h="Debut", list=["Wishiwashi: v PvP je nad 25 % HP v School Form (+1 útok i obrana), pod 25 % přejde do Solo Form.",
+       "V 1★ raidech v regionální podobě, Evropa má vlastní."]),
+     dict(h="Bonusy (GO Pass)", list=["Rank 1: Rain Lure trvá 2× déle, s Deluxe 2× XP za výhru v raidu.", "Rank 20: 2× XP za Nice a lepší hody."]),
+     dict(h="Ve volné přírodě", mons=[["Goldeen", 0], ["Magikarp", 0], ["Tentacool", 0], ["Remoraid", 0], ["Finneon", 0]]),
+     dict(h="Raidy", groups=[["3★", [["Pyukumuku", 0], ["Dondozo", 0]]]], note="1★: Wishiwashi."),
+     dict(h="Field Research", list=["Eventové úkoly, u některých Slowbro Mega Energy. Konkrétní úkoly zatím neoznámeno."]),
+     dict(h="GO Pass", list=["Zdarma od 19. 1. 10:00: encountery, Rain Lure, Premium Battle Pass, Golden Razz.",
+       "Deluxe 4,99 USD (s +6 ranky 6,99 USD): víc encounterů, póza pro avatara, Premium Battle Passy, Rain Lure.",
+       "So 23. 1. 10:00 – po 25. 1. 20:00 bez denního limitu GO Points. Odměny vyzvedni do st 27. 1. 20:00."]),
+     dict(h="Ve stejném týdnu", list=["Spotlight Hour s Goldeenem, Remoraidem a Finneonem (čt 21. 1.) a Max Battle Day (so 23. 1.)."])],
+   src="https://pokemongo.com/ja/news/gone-fishing-2027")
+
+ev(id="res-jan", bosses=[["raid","5","raikou"],["raid","5","entei"],["raid","5","suicune"]], cat="raid", title="5★ raidy: Raikou, Entei a Suicune", start="2027-01-20T06:00", end="2027-01-26T22:00",
+   summary="Legendární psi v 5★ raidech, Raid Hour st 20. 1. 18–19.",
+   sections=[dict(h="Bossové", mons=[["Raikou", 0], ["Entei", 0], ["Suicune", 0]]),
+     dict(h="Tipy", list=["Raikou (Electric): slabý na Ground.", "Entei (Fire): slabý na Water, Ground a Rock.", "Suicune (Water): slabý na Grass a Electric."]),
+     dict(h="Raid Hour", list=["Středa 20. 1. 18:00–19:00"]), dict(h="Countery", link=["raidy", "Otevřít countery v záložce Raidy"])],
+   src="https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/")
+
+ev(id="mega-mawile", bosses=[["raid","mega","mawile_mega"]], cat="raid", title="Mega Mawile v Mega raidech", start="2027-01-20T06:00", end="2027-01-26T22:00",
+   summary="Steel/Fairy Mega boss, slabý na Fire a Ground.", sections=[dict(h="Boss", mons=[["Mega Mawile", 0]])],
+   src="https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/")
+
+ev(id="spotlight-goldeen", cat="spotlight", title="Spotlight Hour: Goldeen, Remoraid a Finneon", start="2027-01-21T18:00", end="2027-01-21T19:00",
+   summary="Tři rybky ve velkém během Gone Fishing, bonus 2× Evolution XP.",
+   sections=[dict(h="Pokémoni", mons=[["Goldeen", 0], ["Remoraid", 0], ["Finneon", 0]], note="Bonus: 2× Evolution XP.")],
+   src="https://leekduck.com/events/pokemonspotlighthour2027-01-21/")
+
+ev(id="reshiram-jan", bosses=[["raid","5","reshiram"]], cat="raid", title="5★ raidy: Reshiram", start="2027-01-27T06:00", end="2027-02-02T22:00",
+   summary="Reshiram v 5★ raidech, Raid Hour st 27. 1. 18–19.",
+   sections=[dict(h="Boss", mons=[["Reshiram", 0]], note="Dragon/Fire, slabý na Ground, Rock a Dragon."),
+     dict(h="Raid Hour", list=["Středa 27. 1. 18:00–19:00"]), dict(h="Countery", link=["raidy", "Otevřít countery v záložce Raidy"])],
+   src="https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/")
+
+ev(id="mega-steelix", bosses=[["raid","mega","steelix_mega"]], cat="raid", title="Mega Steelix v Mega raidech", start="2027-01-27T06:00", end="2027-02-02T22:00",
+   summary="Steel/Ground Mega boss, slabý na Water, Fire, Fighting a Ground.", sections=[dict(h="Boss", mons=[["Mega Steelix", 0]])],
+   src="https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/")
+
+ev(id="spotlight-stunky", cat="spotlight", title="Spotlight Hour: Stunky", start="2027-01-28T18:00", end="2027-01-28T19:00",
+   summary="Stunky ve velkém, bonus 2× Catch XP.", sections=[dict(h="Pokémon", mons=[["Stunky", 0]], note="Bonus: 2× Catch XP.")],
+   src="https://leekduck.com/events/pokemonspotlighthour2027-01-28/")
+
 # ---------------- DO BUDOUCNA (zatím jen datum) ----------------
-for i, (d, t) in enumerate([("2027-01-02", "Community Day Classic"), ("2027-01-09", "Super Mega Raid Day"),
-                            ("2027-01-16", "Community Day"), ("2027-01-23", "Max Battle Day"), ("2027-01-30", "Super Mega Raid Day"),
+for i, (d, t) in enumerate([("2027-01-23", "Max Battle Day"), ("2027-01-30", "Super Mega Raid Day"),
                             ("2027-02-06", "Community Day"), ("2027-02-13", "Raid Day")]):
-    ev(id="tba-%d" % i, cat={"Max": "max", "Com": "cd", "Rai": "raid", "Sup": "raid", "Hat": "event"}[t[:3]], title=t, start=d + "T14:00", end=d + "T17:00", tba=1,
+    ev(id="tba-%d" % (i + 3), cat={"Max": "max", "Com": "cd", "Rai": "raid", "Sup": "raid", "Hat": "event"}[t[:3]], title=t, start=d + "T14:00", end=d + "T17:00", tba=1,
        summary="Datum a čas 14–17 jsou potvrzené, Pokémoni a bonusy zatím ne.",
        sections=[dict(h="Co víme", list=["Datum oznámil tým Pokémon GO, čas 14:00–17:00 podle Leek Duck. Featured Pokémoni a bonusy zatím neoznámeno."])],
        src="https://pokemongo.com/news/save-the-date-s25")
@@ -389,7 +504,7 @@ WEEKLY = [["Úterý", "Showcase Tuesday", "Až 20 kategorií PokéStop Showcase,
           ["Pátek", "Friendship Friday", "2 Special Trades, vyšší šance na Lucky Trade, trade až o 10 % levněji, 2 Candy XL (lvl 31+). Jen osobní trade."],
           ["Neděle", "Scenic Sunday", "Víc Pokémonů i na Routes, kratší vzdálenost na Buddy Candy, Mateo až 3× denně."]]
 
-json.dump({"updated": "2026-12-13", "events": E, "codes": CODES, "weekly": WEEKLY,
+json.dump({"updated": "2026-12-20", "events": E, "codes": CODES, "weekly": WEEKLY,
            "redeem": "https://store.pokemongo.com/offer-redemption"},
           open("../docs/data/events.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(E), "events")
