@@ -924,6 +924,7 @@
 ["Dusknoir (Shadow)","shadow",["ghost"],[["all",14.25,317,"Hex","Shadow Ball*","ghost","ghost"],["ghost",14.25,317,"Hex","Shadow Ball*","ghost","ghost"]],0,"dusknoir_shadow"],
 ["Froslass","",["ice","ghost"],[["all",11.9,253,"Hex","Shadow Ball","ghost","ghost"],["ghost",11.9,253,"Hex","Shadow Ball","ghost","ghost"],["ice",11.16,238,"Powder Snow","Avalanche","ice","ice"]],0,"froslass"],
 ["Froslass (Shadow)","shadow",["ice","ghost"],[["all",14.46,257,"Hex","Shadow Ball","ghost","ghost"],["ghost",14.46,257,"Hex","Shadow Ball","ghost","ghost"],["ice",13.3,236,"Powder Snow","Avalanche","ice","ice"]],0,"froslass_shadow"],
+["Froslass (Mega)","mega",["ice","ghost"],[["all",24.39,658,"Hex","Shadow Ball","ghost","ghost"],["ghost",24.39,658,"Hex","Shadow Ball","ghost","ghost"],["ice",23.1,623,"Powder Snow","Avalanche","ice","ice"]],0,"froslass_mega"],
 ["Rotom","",["electric","ghost"],[["all",12.1,222,"Thunder Shock","Thunderbolt","electric","electric"],["ghost",9.7,178,"Astonish","Ominous Wind","ghost","ghost"],["electric",12.1,222,"Thunder Shock","Thunderbolt","electric","electric"]],0,"rotom"],
 ["Rotom (Fan)","",["electric","flying"],[["all",12.23,302,"Air Slash","Thunderbolt","flying","electric"],["ghost",8.43,208,"Astonish","Ominous Wind","ghost","ghost"]],0,"rotom_fan"],
 ["Rotom (Frost)","",["electric","ice"],[["all",12.65,312,"Thunder Shock","Thunderbolt","electric","electric"],["electric",12.65,312,"Thunder Shock","Thunderbolt","electric","electric"]],0,"rotom_frost"],
