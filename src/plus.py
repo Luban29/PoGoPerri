@@ -21,5 +21,7 @@ PLUS = {
  'sableye_mega':      ('NIGHT_SHADE_PLUS','Night Shade+','ghost',160,2.5),
  'houndoom_mega':     ('DARK_PULSE_PLUS','Dark Pulse+','dark',150,3.0),
  'clefable_mega':     ('MOONBLAST_PLUS','Moonblast+','fairy',160,4.0),
+ 'glalie_mega':       ('ICE_BEAM_PLUS','Ice Beam+','ice',170,3.5),
+ 'froslass_mega':     ('WEATHER_BALL_ICE_PLUS','Weather Ball+','ice',125,1.5),
 }
 LVL = {1:1.0,2:1.1,3:1.2,4:1.3}

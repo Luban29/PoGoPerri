@@ -1,6 +1,7 @@
 # Aktuální raid bossové, Max Battle bossové a seznam Dynamax/Gigantamax Pokémonů -> docs/data/bosses.json
 # Zdroje: Pokémon GO Hub (Current Raid Bosses, 15. 11. 2026), Leek Duck (Twilight Wishes, Deoxys, Mega Metagross,
 # Dynamax Trails), GO Hub DB a godex.site/maxdex (seznam Dynamax a Gigantamax Pokémonů).
+# 27. 12. 2026: Mega Froslass (Super Mega Raid Day 9. 1.) už je v herních datech, Ice Beam+ a Weather Ball+ v plus.py (Dittobase).
 # 20. 12. 2026: 1★/3★ rotace 15.–22. 12. a leden 2027 (ScrapedDuck, Pokémon GO Hub), Max Mondays do 31. 1., Alolan Sandshrew 1★ (Bulbapedia).
 # 13. 12. 2026: Regidrago v 5★ rotaci Champions Celebration (ScrapedDuck), smazané skončené položky.
 # 6. 12. 2026: Shadow 1★/3★ podle ScrapedDuck, Clone Special Raid Day a Winter Holiday podle pokemongo.com.
@@ -16,12 +17,6 @@ RAIDS = [
   ('s3', 'onix', *SEASON, 'Shadow Onix'), ('s3', 'lapras', *SEASON, 'Shadow Lapras'), ('s3', 'stantler', *SEASON, 'Shadow Stantler'),
   # prosinec 2026
   ('s5', 'dialga', '2026-12-02T06:00', '2027-01-05T22:00', 'Shadow Dialga'),
-  # 1★/3★ mezi Champions Celebration a Winter Holiday (ScrapedDuck / Leek Duck)
-  ('1', 'growlithe_hisuian', '2026-12-14T20:00', '2026-12-22T10:00', 'Hisuian Growlithe'), ('1', 'bronzor', '2026-12-14T20:00', '2026-12-22T10:00'),
-  ('1', 'helioptile', '2026-12-14T20:00', '2026-12-22T10:00'), ('1', 'dedenne', '2026-12-14T20:00', '2026-12-22T10:00'),
-  ('3', 'golem_alolan', '2026-12-14T20:00', '2026-12-22T10:00', 'Alolan Golem'), ('3', 'magneton', '2026-12-14T20:00', '2026-12-22T10:00'),
-  ('3', 'marowak_alolan', '2026-12-14T20:00', '2026-12-22T10:00', 'Alolan Marowak'),
-  ('5', 'ho_oh', '2026-12-16T06:00', '2026-12-22T22:00'), ('mega', 'skarmory_mega', '2026-12-16T06:00', '2026-12-22T22:00'),
   # Winter Holiday 22.–28. 12.
   ('1', 'dedenne', '2026-12-22T10:00', '2026-12-28T20:00', 'Dedenne (sváteční kostým)'), ('1', 'wooloo', '2026-12-22T10:00', '2026-12-28T20:00', 'Wooloo (sváteční kostým)'),
   ('1', 'rolycoly', '2026-12-22T10:00', '2026-12-28T20:00'),
@@ -33,7 +28,8 @@ RAIDS = [
   ('1', 'hoothoot', '2026-12-29T10:00', '2027-01-04T20:00', 'Hoothoot (novoroční kostým)'),
   ('5', 'tornadus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Tornadus (Therian)'), ('5', 'thundurus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Thundurus (Therian)'),
   ('5', 'landorus_therian', '2026-12-30T06:00', '2027-01-05T22:00', 'Landorus (Therian)'), ('mega', 'falinks_mega', '2026-12-30T06:00', '2027-01-05T22:00'),
-  # leden 2027 (Pokémon GO Hub, ScrapedDuck); Mega Froslass (Super Mega Raid Day 9. 1.) zatím není v herních datech
+  # leden 2027 (Pokémon GO Hub, ScrapedDuck); Mega Froslass jen na Super Mega Raid Day 9. 1. 14–17
+  ('mega', 'froslass_mega', '2027-01-09T14:00', '2027-01-09T17:00', 'Mega Froslass (Super Mega Raid Day)'),
   ('s5', 'palkia', '2027-01-06T06:00', '2027-02-02T22:00', 'Shadow Palkia'),
   ('mega', 'latios_mega', '2027-01-06T06:00', '2027-01-12T22:00'), ('mega', 'latias_mega', '2027-01-13T06:00', '2027-01-19T22:00'),
   ('5', 'raikou', '2027-01-20T06:00', '2027-01-26T22:00'), ('5', 'entei', '2027-01-20T06:00', '2027-01-26T22:00'),
@@ -42,11 +38,11 @@ RAIDS = [
 ]
 MAX = [
   # tier label, id, from, to, name, note
-  ('2★ · Max Monday', 'eevee', '2026-12-14T06:00', '2026-12-20T21:00', 'Dynamax Eevee', 'Týdenní Max Battles 14.–20. 12.'),
   ('1★ · Max Monday', 'sandshrew_alolan', '2026-12-21T06:00', '2026-12-27T21:00', 'Dynamax Alolan Sandshrew', 'Debut Dynamax Alolan Sandshrewa, týdenní Max Battles 21.–27. 12.'),
   ('1★ · Max Monday', 'magikarp', '2026-12-28T06:00', '2027-01-03T21:00', 'Dynamax Magikarp', 'Týdenní Max Battles 28. 12. – 3. 1.'),
   ('1★ · Max Monday', 'roggenrola', '2027-01-04T06:00', '2027-01-10T21:00', 'Dynamax Roggenrola', 'Týdenní Max Battles 4.–10. 1.'),
   ('Max Monday', 'slowpoke', '2027-01-11T06:00', '2027-01-17T21:00', 'Dynamax Slowpoke', 'Debut Dynamax Slowpoka, týdenní Max Battles 11.–17. 1. Tier zatím nemáme ověřený, countery počítáme jako pro 3★.'),
+  ('6★ · Max Battle Day', 'toxtricity', '2027-01-23T14:00', '2027-01-23T17:00', 'Gigantamax Toxtricity', 'Max Battle Day so 23. 1. 14–17: Gigantamax Toxtricity na všech Power Spotech. Amped nebo Low Key Form poznáš až po výhře.'),
   ('Max Monday', 'mareanie', '2027-01-18T06:00', '2027-01-24T21:00', 'Dynamax Mareanie', 'Debut Dynamax Mareanie, týdenní Max Battles 18.–24. 1. Tier zatím nemáme ověřený, countery počítáme jako pro 3★.'),
   ('1★ · Max Monday', 'trapinch', '2027-01-25T06:00', '2027-01-31T21:00', 'Dynamax Trapinch', 'Týdenní Max Battles 25.–31. 1.'),
 ]
